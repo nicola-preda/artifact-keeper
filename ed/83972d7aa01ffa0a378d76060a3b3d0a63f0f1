@@ -1,0 +1,61 @@
+backend/src/api/handlers/conan.rs
+  s_7295de5a5caaa6::t_2a4ca05b9cf38e 4081-4087,12047
+backend/src/api/handlers/helm.rs
+  s_7295de5a5caaa6::t_e21bbdc20b9650 1464-1470,3175
+backend/src/api/handlers/incus.rs
+  s_7295de5a5caaa6::t_12fc8542166505 1314-1320,4649
+backend/src/api/handlers/test_db_helpers.rs
+  s_7295de5a5caaa6::t_e79993b72fc8d5 3030-3046
+backend/src/services/lifecycle_service/derived_state.rs
+  s_7295de5a5caaa6::t_88b302a33846b9 441-444
+backend/src/services/scan_result_service.rs
+  s_7295de5a5caaa6::t_b794f8dea4d734 955-957,2677-2678,2728-2729,6610-6611,6662
+changes/unreleased/5244-lifecycle-security-score.md
+  s_7295de5a5caaa6::t_eb16b609f94811 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ed83972d7aa01ffa0a378d76060a3b3d0a63f0f1",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 58,
+        "output_tokens": 12524,
+        "cache_creation_input_tokens": 521400,
+        "cache_read_input_tokens": 12716655
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 58,
+          "output_tokens": 12524,
+          "cache_creation_input_tokens": 521400,
+          "cache_read_input_tokens": 12716655
+        }
+      },
+      "tool_uses": {
+        "bash": 25
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 58,
+        "output_tokens": 12524,
+        "cache_creation_input_tokens": 521400,
+        "cache_read_input_tokens": 12716655
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
