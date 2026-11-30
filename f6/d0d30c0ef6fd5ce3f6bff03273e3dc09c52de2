@@ -1,0 +1,59 @@
+backend/migrations/447_builds_retention_rank_index_reset.sql
+  s_7295de5a5caaa6::t_7931eef303d32a 1-7
+backend/migrations/448_builds_retention_rank_index.sql
+  s_7295de5a5caaa6::t_0d5aa6abc19e8e 1-13
+backend/src/migration_repair.rs
+  s_7295de5a5caaa6::t_a0846069096055 608
+backend/src/services/build_retention.rs
+  s_7295de5a5caaa6::t_67a9b53bf1c0f4 8-12,99-106,108-112,127-128,134-135,139,141,148-176,393-394,406,410,418,438-539
+changes/unreleased/6099-builds-retention.md
+  s_7295de5a5caaa6::t_3f2d5e0d06a520 5
+docs/operations/system-settings.md
+  s_7295de5a5caaa6::t_60d0d64092041d 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f6d0d30c0ef6fd5ce3f6bff03273e3dc09c52de2",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 2,
+        "output_tokens": 437,
+        "cache_creation_input_tokens": 842,
+        "cache_read_input_tokens": 513536
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 2,
+          "output_tokens": 437,
+          "cache_creation_input_tokens": 842,
+          "cache_read_input_tokens": 513536
+        }
+      },
+      "tool_uses": {
+        "bash": 1
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 2,
+        "output_tokens": 437,
+        "cache_creation_input_tokens": 842,
+        "cache_read_input_tokens": 513536
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
