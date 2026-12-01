@@ -18,6 +18,20 @@ backend/src/api/handlers/maven.rs
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 65,
+    "ai_additions": 121,
+    "ai_accepted": 121,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 186,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 121,
+        "ai_accepted": 121
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -62,6 +76,10 @@ backend/src/api/handlers/maven.rs
         "cache_read_input_tokens": 5639491
       }
     }
+  },
+  "activity": {
+    "added_sloc": 6,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
