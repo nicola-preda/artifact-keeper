@@ -28,6 +28,20 @@ scripts/ci/test-release-preflight.sh
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 181,
+    "ai_accepted": 181,
+    "git_diff_deleted_lines": 16,
+    "git_diff_added_lines": 181,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 181,
+        "ai_accepted": 181
+      }
+    }
+  },
   "token_usage": {
     "carried": {
       "total": {
