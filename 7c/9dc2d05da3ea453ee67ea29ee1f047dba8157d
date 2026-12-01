@@ -1,0 +1,50 @@
+.github/workflows/release-candidate.yml
+  s_7295de5a5caaa6::t_b43ffe1e7affa0 838-839,891-893,895,898,900,903,909-913,936-940,1013,1056-1058,1125,1134-1135,1198-1200,1261,1329,1378-1381,1398-1406,1451,1499
+.github/workflows/release-promote.yml
+  s_7295de5a5caaa6::t_dc2663e33eb7d2 335-338,412,431,534
+.github/workflows/release.yml
+  s_7295de5a5caaa6::t_c616cd029e2028 299,408-409,605-613,615-619,634-635,644-647,759,1173,1176,1806,1892-1893,1929
+scripts/ci/assert-candidate-certified.sh
+  s_7295de5a5caaa6::t_3ff7b45f6ae8d3 74-79,98-99,448-479,493,510
+scripts/ci/release-preflight.sh
+  s_7295de5a5caaa6::t_d34ce1ea70cc07 458-459,462-463
+scripts/ci/test-assert-candidate-certified.sh
+  s_7295de5a5caaa6::t_e3d5414ad8c987 44,51-52,56,112,440-475
+scripts/ci/test-release-preflight.sh
+  s_7295de5a5caaa6::t_7d1cd6e3daa1f3 76-78,181,184,240-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7c9dc2d05da3ea453ee67ea29ee1f047dba8157d",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 42,
+        "output_tokens": 15892,
+        "cache_creation_input_tokens": 42215,
+        "cache_read_input_tokens": 2582342
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 42,
+          "output_tokens": 15892,
+          "cache_creation_input_tokens": 42215,
+          "cache_read_input_tokens": 2582342
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
