@@ -1,0 +1,65 @@
+backend/src/services/grype_scanner.rs
+  s_7295de5a5caaa6::t_5f96483af450d1 233-235,4467-4471
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "80a0c7fb1acee1a3f0e9e471f500bb40c00445c4",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 1327,
+        "cache_creation_input_tokens": 2729,
+        "cache_read_input_tokens": 1691985
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 1327,
+          "cache_creation_input_tokens": 2729,
+          "cache_read_input_tokens": 1691985
+        }
+      },
+      "tool_uses": {
+        "bash": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 106,
+        "output_tokens": 28235,
+        "cache_creation_input_tokens": 151786,
+        "cache_read_input_tokens": 6603001
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 106,
+          "output_tokens": 28235,
+          "cache_creation_input_tokens": 151786,
+          "cache_read_input_tokens": 6603001
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 4,
+        "output_tokens": 1327,
+        "cache_creation_input_tokens": 2729,
+        "cache_read_input_tokens": 1691985
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
