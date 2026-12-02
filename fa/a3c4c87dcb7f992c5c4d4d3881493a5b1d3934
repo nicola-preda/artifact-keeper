@@ -1,0 +1,45 @@
+.github/workflows/release.yml
+  s_7295de5a5caaa6::t_7b30b7717cf5b6 607-616,1182-1188,1902-1905,1941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "faa3c4c87dcb7f992c5c4d4d3881493a5b1d3934",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "tool_uses": {
+        "agent": 1,
+        "bash": 7,
+        "sendmessage": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 84,
+        "output_tokens": 23523,
+        "cache_creation_input_tokens": 520871,
+        "cache_read_input_tokens": 10809792
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 84,
+          "output_tokens": 23523,
+          "cache_creation_input_tokens": 520871,
+          "cache_read_input_tokens": 10809792
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
