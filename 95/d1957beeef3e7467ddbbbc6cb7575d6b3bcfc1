@@ -24,6 +24,20 @@ changes/unreleased/6098-builds-link.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 88,
+    "ai_additions": 450,
+    "ai_accepted": 450,
+    "git_diff_deleted_lines": 113,
+    "git_diff_added_lines": 538,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 450,
+        "ai_accepted": 450
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
