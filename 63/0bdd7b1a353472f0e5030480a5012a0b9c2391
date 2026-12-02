@@ -1,0 +1,44 @@
+.github/workflows/nightly-release-gate.yml
+  s_7295de5a5caaa6::t_62ad328c9d0f97 358,494
+.github/workflows/release-candidate.yml
+  s_7295de5a5caaa6::t_ef460fc7f27f1a 1191
+.github/workflows/release-gate-rehearsal.yml
+  s_7295de5a5caaa6::t_477a86fa25b40e 273
+.github/workflows/release.yml
+  s_7295de5a5caaa6::t_14d879aedb3026 760
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "630bdd7b1a353472f0e5030480a5012a0b9c2391",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 22,
+        "output_tokens": 9059,
+        "cache_creation_input_tokens": 14161,
+        "cache_read_input_tokens": 1046450
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 22,
+          "output_tokens": 9059,
+          "cache_creation_input_tokens": 14161,
+          "cache_read_input_tokens": 1046450
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
