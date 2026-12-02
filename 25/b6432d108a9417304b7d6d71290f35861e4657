@@ -34,6 +34,20 @@ changes/unreleased/5872-maven-version-policy.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 290,
+    "ai_accepted": 290,
+    "git_diff_deleted_lines": 67,
+    "git_diff_added_lines": 290,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 290,
+        "ai_accepted": 290
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -81,6 +95,11 @@ changes/unreleased/5872-maven-version-policy.md
         "cache_read_input_tokens": 26460741
       }
     }
+  },
+  "activity": {
+    "added_sloc": 31,
+    "deleted_sloc": 3,
+    "checkpoints": 2
   },
   "proton_build": "1.7.6-proton.8"
 }
