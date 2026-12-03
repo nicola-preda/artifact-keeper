@@ -1,0 +1,162 @@
+.env.example
+  s_7295de5a5caaa6::t_faede382a09426 491-495,508-510,693-697,973,1009-1011,1834-1836
+backend/migrations/457_sso_sessions_expires_at_index.sql
+  s_7295de5a5caaa6::t_4ae1a7cc696781 1-13
+backend/migrations/458_sync_tasks_redrive.sql
+  s_7295de5a5caaa6::t_466f80a8de67af 1-28
+backend/src/api/handlers/builds.rs
+  s_7295de5a5caaa6::t_1c5de48a3fe2e3 5,25,27-29,32,41-45,50-51,53,57,354-358,817,829,899,911,947-1132,1142-1143,1161-1163,2281-2304,2319,2676-2896
+backend/src/api/handlers/conan.rs
+  s_7295de5a5caaa6::t_326772e18bc78a 12090-12121
+backend/src/api/handlers/conda.rs
+  s_7295de5a5caaa6::t_705ec7148bac12 1395
+backend/src/api/handlers/helm.rs
+  s_7295de5a5caaa6::t_cf8700cfe62e51 3219-3251
+backend/src/api/handlers/huggingface.rs
+  s_7295de5a5caaa6::t_0d9ab59fc6750d 856-858,1233-1234,4112-4200
+backend/src/api/handlers/incus.rs
+  s_7295de5a5caaa6::t_70b521e9fb2ca9 1314-1320,4620-4655
+backend/src/api/handlers/maven.rs
+  s_7295de5a5caaa6::t_8e8fb2fd63b03f 12356-12469
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_16c51bc315b22e 13846-13848,13850,54308-54380
+backend/src/api/handlers/permissions.rs
+  s_7295de5a5caaa6::t_205534690bf73c 173-185,343,350
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_4cec37323d40fc 2121-2150,2155,12450-12458
+backend/src/api/handlers/pypi.rs
+  s_7295de5a5caaa6::t_5aeee92b090798 516-581,592-598,610-637,645,650-662,666-667,669-677,16578-16736
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_a28bbcbb5d8fe4 9262-9264
+backend/src/api/handlers/sso.rs
+  s_7295de5a5caaa6::t_17ca8fbb53f170 831,1940-1971,3894-3948
+backend/src/api/handlers/test_db_helpers.rs
+  s_7295de5a5caaa6::t_ea07f74218ab83 3059-3115
+backend/src/api/middleware/upload_guard.rs
+  s_7295de5a5caaa6::t_2459e6c4a4bba3 4,196,301
+backend/src/api/routes.rs
+  s_7295de5a5caaa6::t_b197b3e57f1d0f 111,521,595-640,654,660,686,2551-2689,3050
+backend/src/config.rs
+  s_7295de5a5caaa6::t_14a8fd11775197 163-290,1941-1942,2986,6629-6736
+backend/src/main.rs
+  s_7295de5a5caaa6::t_c42ded52c40eef 494-498,2331,4213-4984
+backend/src/migration_repair.rs
+  s_7295de5a5caaa6::t_54a735be3846fb 609
+backend/src/services/analytics_service.rs
+  s_7295de5a5caaa6::t_b39abb9561ae0e 534-577,579-618,622-630,1563-1663
+backend/src/services/audit_export.rs
+  s_7295de5a5caaa6::t_f99d2949f7d660 176,1139
+backend/src/services/audit_service.rs
+  s_7295de5a5caaa6::t_51aa6c16e1040c 351-353,497,526-527,551,2202,2510
+backend/src/services/auth_config_service.rs
+  s_7295de5a5caaa6::t_399aa233838d71 2088-2105,2108-2115,2198-2216,2219-2226,2438-2508,4868-5029
+backend/src/services/build_service.rs
+  s_7295de5a5caaa6::t_9d0db09ad87c70 5-6,53-60,150-175
+backend/src/services/cache_classifier.rs
+  s_7295de5a5caaa6::t_af4481c7f851f8 349-355,1028,1030-1032,1058-1064,1067,1081,2107-2110
+backend/src/services/health_monitor_service.rs
+  s_7295de5a5caaa6::t_3ef244c43a48f6 757-798,800-829,833-839,1550-1619
+backend/src/services/lifecycle_service.rs
+  s_7295de5a5caaa6::t_b6fc246a03ac96 3314-3404
+backend/src/services/lifecycle_service/derived_state.rs
+  s_7295de5a5caaa6::t_d6ff157c166774 441-450
+backend/src/services/oidc_env_bootstrap.rs
+  s_7295de5a5caaa6::t_7da2f8a03286b7 26,65-71,151-152,155-156,922
+backend/src/services/peer_instance_service.rs
+  s_7295de5a5caaa6::t_a2cfcbf9ca68ca 135-147,149,155-168,171,1983-2102
+backend/src/services/proxy_catalog.rs
+  s_7295de5a5caaa6::t_cf8344f6cea44e 284-305,671-672,695,700,720-721,737,740,762,779-784,2656-2753
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_854246a73d005d 1380-1415,5125,5135-5162,20776-20843
+backend/src/services/scan_result_service.rs
+  s_7295de5a5caaa6::t_f4e4aa56f85e9d 955-958,2688-2689,2706,2711,2713,2738-2740,2763-2765,2767,6635-6692
+backend/src/services/scheduler_service.rs
+  s_7295de5a5caaa6::t_2ef7a15e0dbbbd 331-351,353-357,359-361,363,365-380,383-388,390,392-405,407-420,422,424,426-437,439,441-590,592-604,606,608-654,657-658,660-668,670-683,688-689,691-720,725-726,728-730,732,734-744,746-755,757,760-766,768-770,772,774-785,787-817,819-833,835-844,846-847,849-851,853,855-870,872-890,892-896,898,900-920,922-923,925,927-944,946-950,952,954-1010,1012,1014-1020,1022-1031,1033,1035-1053,1055-1059,1061,1063-1087,1091-1095,1097,1099-1104,1106-1112,1114,1116-1119,1121-1123,1125-1128,1130,1132-1136,1138-1144,1146,1148-1161,1163-1179,1182-1184,1186,1188-1199,1201-1208,1219-1221,1223,1225-1236,1238-1253,1255-1268,1283-1285,1287,1289-1294,1296-1302,1305,1307-1316,1318-1319,1322,1324-1331,1333-1347,1351-1359,1361-1365,1367-1383,1385-1406,1408-1411,1414-1418,1420,1423,1425-1438,1440-1451,1453-1489,1491,1493-1499,1501-1514,1516-1520,1522,1524-1533,1535-1542,1544-1548,1552-1564,1567-1578,1581-1595,1598-2145,2436-2448,2457,2462,6660-8660
+backend/src/services/storage_stats_service.rs
+  s_7295de5a5caaa6::t_fefbfe76cae137 67-68,94-95,107-110,149-150,158-161,1530-1572
+backend/src/services/sync_worker.rs
+  s_7295de5a5caaa6::t_61c5351e7cbbd6 593-611,613-620,1302-1319,1331,1334,1340,1349,1356-1364,1477,1495,1499,1549-1666,2141-2145,2155,2191-2197,2210-2219,2240-2290,2712,3224-3227,3236-3238,3251-3253,6967-6968,6978-6980,7171-7190,7192-7193,7198,7204,7207-7208,7213,7218-7242,7245,7247,7249-7258,7260-7456,8923-10002
+backend/src/services/upstream_pause.rs
+  s_7295de5a5caaa6::t_681324f763cac9 350-356,359-362,367,369,375,383,391,399,409,414-422,426
+backend/src/storage/mod.rs
+  s_7295de5a5caaa6::t_71f41d9ab0d84c 10-11
+backend/src/storage/recording.rs
+  s_7295de5a5caaa6::t_21ce5429cafe55 1-94
+backend/src/storage/s3.rs
+  s_7295de5a5caaa6::t_4a9c5582c41591 49-53,60-64,576-655,934-935,1004-1006,1079-1097,1200,1225,2057-2061,2347-2348,2356-2364,8986-9226
+backend/tests/sso_oidc_login_callback_e2e_tests.rs
+  s_7295de5a5caaa6::t_de1155afae1d80 703-754
+changes/unreleased/5244-lifecycle-security-score.md
+  s_7295de5a5caaa6::t_2d763a6b9098bc 1-5
+changes/unreleased/6096-builds-delete.md
+  s_7295de5a5caaa6::t_a498dfa8320872 1-5
+changes/unreleased/6457-redrive-pushes-refused-by-a-healthy-peer.md
+  s_7295de5a5caaa6::t_ced58b72a44a51 1-5
+changes/unreleased/6505-oidc-display-name-claim.md
+  s_7295de5a5caaa6::t_8b4c89d76665ed 1-5
+changes/unreleased/6564-permissions-list-generic-plan.md
+  s_7295de5a5caaa6::t_1086d6cb0dc3e6 1-5
+changes/unreleased/6568-conda-upload-timeout.md
+  s_7295de5a5caaa6::t_2acaf62b1f1766 1-5
+changes/unreleased/6580-skip-unfilled-proxy-placeholders.md
+  s_7295de5a5caaa6::t_b8f47523f7b084 1-5
+changes/unreleased/6602-virtual-member-send-retry.md
+  s_7295de5a5caaa6::t_9ebbdca8254381 1-7
+changes/unreleased/6627-pypi-root-index-not-buffered.md
+  s_7295de5a5caaa6::t_c6157161e50a68 1-5
+changes/unreleased/6633-s3-presign-expiry-and-redirect-log.md
+  s_7295de5a5caaa6::t_908d5790537d05 1-7
+changes/unreleased/6637-oci-replication-streams-blobs.md
+  s_7295de5a5caaa6::t_a39a788928f409 1-5
+changes/unreleased/6638-mirror-pass-rearms-failed-pushes.md
+  s_7295de5a5caaa6::t_2a2db21b79b599 1-5
+changes/unreleased/6644-oss-virtual-hosted-style.md
+  s_7295de5a5caaa6::t_fdc9cb81488b63 1-7
+changes/unreleased/6652-hf-remote-listing-at-sha-revalidates.md
+  s_7295de5a5caaa6::t_f50c9f51f224a5 1-5
+changes/unreleased/6656-health-log-retention.md
+  s_7295de5a5caaa6::t_db1c09a6925029 1-7
+changes/unreleased/6657-sso-session-cleanup.md
+  s_7295de5a5caaa6::t_1fc6320f34f066 1-5
+changes/unreleased/6657-sso-sessions-expires-index.md
+  s_7295de5a5caaa6::t_692fdcce6ad5b8 1-5
+changes/unreleased/6658-sso-exchange-code-cleanup.md
+  s_7295de5a5caaa6::t_14b22915d9634d 1-5
+changes/unreleased/6659-metrics-snapshot-retention.md
+  s_7295de5a5caaa6::t_28c3dbe4d1c2b8 1-7
+docs/audit-events.md
+  s_7295de5a5caaa6::t_f5eed9f3132377 313-318
+docs/huggingface.md
+  s_7295de5a5caaa6::t_e5ae13615c8b38 47,49-56
+docs/operations/health-log-retention.md
+  s_7295de5a5caaa6::t_c0e69a1c35b281 1-27
+docs/operations/metrics-snapshot-retention.md
+  s_7295de5a5caaa6::t_4f4b7becf3598c 1-34
+docs/operations/peer-sync-retries.md
+  s_7295de5a5caaa6::t_f8af9799899618 9,18-32,41-51,58,70-71
+docs/operations/presigned-downloads.md
+  s_7295de5a5caaa6::t_b5789a9d1a1c9b 17-43,104,108-140
+docs/operations/sso-exchange-code-cleanup.md
+  s_7295de5a5caaa6::t_8cf7a220173f75 1-22
+docs/operations/sso-session-cleanup.md
+  s_7295de5a5caaa6::t_67c4d2334904d9 1-18
+scripts/native-tests/test-s3-sts-rotation.sh
+  s_7295de5a5caaa6::t_86b70597b7bf5b 288-289,530-531,630-631,712-713
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3d23886299b89eb965a2aa95c89fa2c54c69052b",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
