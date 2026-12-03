@@ -1,0 +1,22 @@
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_b1c1082bfcd4b6 7533-7539,7822-7824
+backend/src/config.rs
+  s_7295de5a5caaa6::t_ddcf58692920d8 1830-1831
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d055ecd250518d009c3d9d13dcefe0a5ee32ccf4",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
