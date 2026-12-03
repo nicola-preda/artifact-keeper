@@ -1,0 +1,24 @@
+.env.example
+  s_7295de5a5caaa6::t_993b6fe304eef6 695-698
+changes/unreleased/5217-presigned-remote-blob-repair.md
+  s_7295de5a5caaa6::t_7d47fb537403b9 5
+docs/operations/download-integrity.md
+  s_7295de5a5caaa6::t_f6e5a38d8491c9 109-110,117-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7277c7e0e25e3c63214eae0aaf9f5b6df8fb497c",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
