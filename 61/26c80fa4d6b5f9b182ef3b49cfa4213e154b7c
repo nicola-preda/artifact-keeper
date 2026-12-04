@@ -1,0 +1,42 @@
+.config/quarantine.toml
+  s_7295de5a5caaa6::t_0facf9bae6afb9 12-13
+scripts/ci/quarantine.py
+  s_7295de5a5caaa6::t_0bc7fe829b4345 46-47,115
+scripts/ci/test-quarantine.sh
+  s_7295de5a5caaa6::t_cdadb167389515 62-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6126c80fa4d6b5f9b182ef3b49cfa4213e154b7c",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 16,
+        "output_tokens": 2524,
+        "cache_creation_input_tokens": 108910,
+        "cache_read_input_tokens": 521380
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 16,
+          "output_tokens": 2524,
+          "cache_creation_input_tokens": 108910,
+          "cache_read_input_tokens": 521380
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
