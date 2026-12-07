@@ -1,0 +1,106 @@
+backend/src/api/handlers/hex.rs
+  s_7295de5a5caaa6::t_0386b5f3b67600 4693-4736
+  s_7295de5a5caaa6::t_d685861dc67cad 4692
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_655e216ba8b528 5622,39942
+backend/src/services/signing_service.rs
+  s_7295de5a5caaa6::t_25cadc0606c2d2 34-38,1849,4584,4675,4714-4777
+  s_7295de5a5caaa6::t_de237e0aa260cc 2256-2259,2282
+  s_7295de5a5caaa6::t_9bb0511d148a5a 60
+changes/unreleased/6814-hex-registry-rsa-4096.md
+  s_7295de5a5caaa6::t_8441c2b22f7a7f 1-6
+  s_7295de5a5caaa6::t_cc427cd948f6cd 7
+.config/nextest.toml
+  s_7295de5a5caaa6::t_42be91da927bd8 200-201,203
+backend/src/api/handlers/signing.rs
+  s_7295de5a5caaa6::t_7c7fdad8dcbdb3 26,353-355,388-397,1772-1780,1784-1798,1800-1815,1817-1823
+  s_7295de5a5caaa6::t_172130d215fa1c 1781-1783,1799,1816
+Cargo.toml
+  s_7295de5a5caaa6::t_a0edaa30fb1c1f 130-132
+changes/unreleased/6813-alpine-apkindex-rsa-sha256.md
+  s_7295de5a5caaa6::t_2a88b09024c58a 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6cbe2f676aecc8ed44a7796c733d56548914b563",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 125,
+    "ai_accepted": 125,
+    "git_diff_deleted_lines": 10,
+    "git_diff_added_lines": 125,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 125,
+        "ai_accepted": 125
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 5528,
+        "cache_creation_input_tokens": 18295,
+        "cache_read_input_tokens": 3081951
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 5528,
+          "cache_creation_input_tokens": 18295,
+          "cache_read_input_tokens": 3081951
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "bash": 2,
+        "sendmessage": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 86,
+        "output_tokens": 29219,
+        "cache_creation_input_tokens": 301323,
+        "cache_read_input_tokens": 10986896
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 86,
+          "output_tokens": 29219,
+          "cache_creation_input_tokens": 301323,
+          "cache_read_input_tokens": 10986896
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 26,
+        "output_tokens": 5528,
+        "cache_creation_input_tokens": 18295,
+        "cache_read_input_tokens": 3081951
+      }
+    },
+    "origins": [
+      "2cdc83ac82c95fa8e6bd69b70d22614e832f1801",
+      "3f2a7128dcbfee5371eeacc4e8fc3376aa199d24",
+      "69940c5845cc37dc731d8fa04662ab25e374256e",
+      "d8b746afd0c64e5275c5bbb87447e733b235cb62"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
