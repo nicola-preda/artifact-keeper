@@ -1,0 +1,140 @@
+backend/src/api/handlers/admin.rs
+  s_7295de5a5caaa6::t_88d7b8fe6d3e1c 1151,3483-3511,3524-3525
+backend/src/services/exception_queue.rs
+  s_7295de5a5caaa6::t_920910dca8c191 29-35,197-199,201-206,242,249-250,1415,1491-1589
+  s_7295de5a5caaa6::t_8e3df97be9c354 75-77,90,1416-1452,1454-1490
+  s_7295de5a5caaa6::t_4fbb169b9c0b53 63,138-142,144-146,148-149,169-189,191-192,194-196,200,207-208,213-214,219-220,225-226,230,232,243,438,440-441,487-492,502-535,537-541,588,659,664-665,667-687,691,697-698,712,720-721,727,729,733-740,745,749-752,760-929,932-976,1058,1453
+  s_7295de5a5caaa6::t_6d8d251d06f455 44-48,56,59-62,143,147
+  s_7295de5a5caaa6::t_184ef6bc4e5176 72-74
+  s_7295de5a5caaa6::t_2555ae5061cef5 94,103
+backend/src/api/handlers/age_gate.rs
+  s_7295de5a5caaa6::t_e7dff6c642c6dd 100-101,738,753-758,760,762,846,877,1240-1241,1244-1256,1261-1263,1265-1266,1268-1288,1291-1294,1296-1297,1300,1307,1315-1317,1527,1624-1625,2810-2835,2837-2863
+  s_7295de5a5caaa6::t_e8171cd2a870e0 255-270,671,2701-2702,3144-3168,3170-3172,3174-3176,3182-3189,3202-3208
+  s_7295de5a5caaa6::t_63bd47774b7b18 827-831,864-868,913-918,939-940,942-944,946,978-985,1013-1020,1047-1052,1072-1074,1094-1101,1119-1126,1147,1211,1230-1237,1257-1260,1289,2999-3143
+  s_7295de5a5caaa6::t_6d0d05532ac02d 748-752,759,771-802,1148,1155,1160-1165,1242-1243,1264,1267,1290,1295,1298-1299,1301-1306,1308-1314,2836,2864-2998
+  s_7295de5a5caaa6::t_658c59910b9db3 190-195,248-252,289-308,400-401,425-427,643,653-657,672,681-691,941,945,961-965,1000,1035,1071,1075,1195,1600-1604,1778,1854,1856,1858-1868,2712-2716,2724,2763-2764,2776,2782-2788,2795,3169,3173,3177-3181,3190-3201,3209-3257
+backend/src/services/age_gate_service.rs
+  s_7295de5a5caaa6::t_3e08a18b0c01f5 933-946,1593,1597-1604,1616-1617,1624-1625,1655-1656,1658,1665-1666,3770-3775
+  s_7295de5a5caaa6::t_3c187291a9f1e0 357,4242
+  s_7295de5a5caaa6::t_ea52b9b4a384c9 722-736,1641,1686,1718-1726,1734-1739,1747,1782-1785,1795-1796,1802,1817-1853,2195,2237,2441
+docs/security/scan-on-proxy.md
+  s_7295de5a5caaa6::t_a80baf7c6e286e 329-335
+  s_7295de5a5caaa6::t_791a43ff5665bf 321-326
+backend/migrations/464_package_exception_queue.sql
+  s_7295de5a5caaa6::t_604db15b33d5b9 29-30,32
+  s_7295de5a5caaa6::t_ab0362f4b6fb11 10-11
+  s_7295de5a5caaa6::t_b0541ed8681f1c 14-17
+changes/unreleased/5152-package-exception-queue.md
+  s_7295de5a5caaa6::t_bd6102ac31579e 10
+  s_7295de5a5caaa6::t_57fd4cc47fc5fa 7,9,12-17,19-20
+backend/migrations/465_contract_of_464_age_gate_reviews_gate_key.sql
+  s_7295de5a5caaa6::t_46d02f3b9158f3 2,4-20,21-22
+  s_7295de5a5caaa6::t_5498687334fcbc 1,23-29
+  s_7295de5a5caaa6::t_dc992a6a1dcb0c 2,4-20,21-22
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_d9f126dfb1c5e2 11902,12586-12593,14399,14423,14430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bc68d0e9014b749867dec95de9c43c8b82519e2d",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <nicola.preda@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 15,
+    "ai_accepted": 15,
+    "git_diff_deleted_lines": 15,
+    "git_diff_added_lines": 15,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 15,
+        "ai_accepted": 15
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 378,
+        "output_tokens": 114083,
+        "cache_creation_input_tokens": 7536344,
+        "cache_read_input_tokens": 99194394
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 378,
+          "output_tokens": 114083,
+          "cache_creation_input_tokens": 7536344,
+          "cache_read_input_tokens": 99194394
+        }
+      },
+      "tool_uses": {
+        "agent": 11,
+        "askuserquestion": 3,
+        "bash": 160,
+        "edit": 1,
+        "sendmessage": 2,
+        "workflow": 2,
+        "write": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 1543,
+        "output_tokens": 438899,
+        "cache_creation_input_tokens": 11971290,
+        "cache_read_input_tokens": 185473613
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 1543,
+          "output_tokens": 438899,
+          "cache_creation_input_tokens": 11971290,
+          "cache_read_input_tokens": 185473613
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 378,
+        "output_tokens": 114083,
+        "cache_creation_input_tokens": 7536344,
+        "cache_read_input_tokens": 99194394
+      }
+    },
+    "origins": [
+      "05b94b818510a94c19f3635c9a452f651a3ac30b",
+      "195d824098c2af9b68ba638ece42a07e6373977c",
+      "2d38d45954f0286a4b280b06f1337caabaad036d",
+      "35e2d6f13fd49d2caac9055366ccd05edff54785",
+      "451a5bec66dc7ba075154e90087b0a7261de85b9",
+      "55cf5e088ba770196afd16c583a9ee9d35d01e2d",
+      "55ecc5e840fe990a0616b08ef4d099bdeb46b1a3",
+      "564a7fb8072873172eb549f199c83a7d5965057c",
+      "6e73033e23a9f3c88d5b1d307aa59238a34173c2",
+      "7270842ef7af492309b2387ea91d13a8250a5fac",
+      "72d1282c5957530297e67627b8c7eb7acad60b90",
+      "948456406777027517b014b756916314b318282f",
+      "a39867ffb00ca46f7134aea36790ad45dee0373c",
+      "c67bad51443f5dfcbd8de920d2a22e872997e1e0",
+      "d20d66020cea33aca7a5acf0eb69bae3d7cdc80a"
+    ]
+  },
+  "activity": {
+    "added_sloc": 89,
+    "checkpoints": 2,
+    "span_seconds": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
