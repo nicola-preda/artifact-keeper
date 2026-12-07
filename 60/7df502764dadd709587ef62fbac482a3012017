@@ -1,0 +1,43 @@
+backend/src/services/image_scanner.rs
+  h_4d0bfcca3c57b7 452-472,601-602,2506-2571
+backend/src/services/scanner_adapter_client.rs
+  h_4d0bfcca3c57b7 879-912,924,926-934,956,1061-1063,1813-1873
+changes/unreleased/6635-fs-scan-client-header.md
+  h_4d0bfcca3c57b7 1-5
+docker/scanner-adapter/README.md
+  h_4d0bfcca3c57b7 217-221
+docker/scanner-adapter/sched_test.go
+  h_4d0bfcca3c57b7 4,6,541-577
+docker/scanner-adapter/testdata/client_key_vectors.json
+  h_4d0bfcca3c57b7 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "607df502764dadd709587ef62fbac482a3012017",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 88,
+        "output_tokens": 13902,
+        "cache_creation_input_tokens": 1003723,
+        "cache_read_input_tokens": 6498450
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 88,
+          "output_tokens": 13902,
+          "cache_creation_input_tokens": 1003723,
+          "cache_read_input_tokens": 6498450
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
