@@ -1,0 +1,57 @@
+backend/migrations/396_repositories_version_policy.sql
+  s_7295de5a5caaa6::t_30d54b695f8f76 1-7
+backend/src/api/handlers/promotion.rs
+  s_7295de5a5caaa6::t_a077de160e58d5 1754-1764,2290-2306
+backend/src/api/handlers/maven.rs
+  s_7295de5a5caaa6::t_608449e420e01e 5573-5584,10760-10861
+changes/unreleased/5872-maven-version-policy.md
+  s_7295de5a5caaa6::t_89ca634ee317aa 1-5
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_9c40451b9c593e 1271-1276,1675-1681,2039-2042,2574,2694-2708,5400-5411,5715-5718,5966,6030,7403-7406,7569-7570,13016-13026,17272,21331,21399,22854,25550-25633,39595
+backend/src/services/migration_worker.rs
+  s_7295de5a5caaa6::t_dcbbf3e7a57003 2370-2379
+backend/src/models/repository.rs
+  s_7295de5a5caaa6::t_1351ffd3e7492d 366-420
+backend/src/services/maven_version_policy.rs
+  s_7295de5a5caaa6::t_3a6868342fefa3 1-292
+backend/src/api/handlers/approval.rs
+  s_7295de5a5caaa6::t_0a081c483641d6 1108-1117
+backend/src/services/mod.rs
+  s_7295de5a5caaa6::t_196dcbef5c1cc5 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29bf7ef9fb351b96a5f2004eacc74b26da3601dd",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <nicola.preda@proton.ch>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 679,
+    "ai_accepted": 679,
+    "git_diff_deleted_lines": 1,
+    "git_diff_added_lines": 679,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 679,
+        "ai_accepted": 679
+      }
+    }
+  },
+  "token_usage": {
+    "origins": [
+      "3fa6810767119519a15fd6ddde7368d29fed6925"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
