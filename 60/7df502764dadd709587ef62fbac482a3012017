@@ -21,6 +21,15 @@ docker/scanner-adapter/testdata/client_key_vectors.json
       "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 276,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 15,
+    "git_diff_added_lines": 276,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
