@@ -25,6 +25,20 @@ docs/sso-oidc-signing-algorithms.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 267,
+    "ai_additions": 360,
+    "ai_accepted": 360,
+    "git_diff_deleted_lines": 17,
+    "git_diff_added_lines": 627,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 360,
+        "ai_accepted": 360
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -72,6 +86,12 @@ docs/sso-oidc-signing-algorithms.md
         "cache_read_input_tokens": 9240286
       }
     }
+  },
+  "activity": {
+    "added_sloc": 60,
+    "deleted_sloc": 5,
+    "checkpoints": 3,
+    "span_seconds": 10
   },
   "proton_build": "1.7.6-proton.8"
 }
