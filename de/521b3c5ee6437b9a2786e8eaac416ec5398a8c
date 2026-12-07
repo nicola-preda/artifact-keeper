@@ -1,0 +1,49 @@
+backend/src/api/handlers/security_reviewers.rs
+  s_7295de5a5caaa6::t_de6fb53141a08a 761-839
+changes/unreleased/5774-security-reviewer-grants.md
+  s_7295de5a5caaa6::t_3d83d04e7929a1 5
+docs/operations/backup-and-restore.md
+  s_7295de5a5caaa6::t_223c48c5cefeab 23
+backend/src/api/handlers/groups.rs
+  s_7295de5a5caaa6::t_8a9a063c2dd597 661-665,670-671,678,681-692,822-824,826-828,838,932-960
+backend/src/services/backup_service.rs
+  s_7295de5a5caaa6::t_26bf36672d4d8c 7933-8076
+backend/src/services/backup_service/content_tables.rs
+  s_7295de5a5caaa6::t_7214cc7b133a61 3-4,83-85,312-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "de521b3c5ee6437b9a2786e8eaac416ec5398a8c",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 290,
+    "ai_accepted": 290,
+    "git_diff_deleted_lines": 46,
+    "git_diff_added_lines": 290,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 290,
+        "ai_accepted": 290
+      }
+    }
+  },
+  "token_usage": {
+    "origins": [
+      "732b4ea21e7258f49a7787134f6c4e68a9a4f7ee"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
