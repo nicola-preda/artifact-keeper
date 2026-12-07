@@ -18,6 +18,20 @@ changes/unreleased/6813-alpine-apkindex-rsa-sha256.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 10,
+    "ai_additions": 174,
+    "ai_accepted": 174,
+    "git_diff_deleted_lines": 47,
+    "git_diff_added_lines": 184,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 174,
+        "ai_accepted": 174
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
