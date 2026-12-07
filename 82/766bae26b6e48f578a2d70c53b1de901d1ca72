@@ -1,0 +1,68 @@
+backend/src/api/middleware/auth.rs
+  s_7295de5a5caaa6::t_963d97ad9ea29d 4582-4583,4587-4609,6595-6608
+changes/unreleased/6593-virtual-anon-challenge.md
+  s_7295de5a5caaa6::t_22170ddf017ff5 3,5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82766bae26b6e48f578a2d70c53b1de901d1ca72",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 41,
+    "ai_accepted": 41,
+    "git_diff_deleted_lines": 4,
+    "git_diff_added_lines": 41,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 41,
+        "ai_accepted": 41
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 50,
+        "output_tokens": 11813,
+        "cache_creation_input_tokens": 21454,
+        "cache_read_input_tokens": 10704314
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 50,
+          "output_tokens": 11813,
+          "cache_creation_input_tokens": 21454,
+          "cache_read_input_tokens": 10704314
+        }
+      },
+      "tool_uses": {
+        "bash": 25
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 50,
+        "output_tokens": 11813,
+        "cache_creation_input_tokens": 21454,
+        "cache_read_input_tokens": 10704314
+      }
+    },
+    "origins": [
+      "4e56629925e1c682040196bc1a7281c49efae0a4"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
