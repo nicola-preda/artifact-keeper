@@ -38,6 +38,20 @@ scripts/ci/windows-tls-smoke.ps1
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 366,
+    "ai_accepted": 366,
+    "git_diff_deleted_lines": 105,
+    "git_diff_added_lines": 366,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 366,
+        "ai_accepted": 366
+      }
+    }
+  },
   "token_usage": {
     "carried": {
       "total": {
@@ -55,6 +69,10 @@ scripts/ci/windows-tls-smoke.ps1
         }
       }
     }
+  },
+  "activity": {
+    "added_sloc": 5,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
