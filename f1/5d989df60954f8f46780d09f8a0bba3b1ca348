@@ -1,0 +1,26 @@
+backend/src/api/handlers/pypi.rs
+  s_7295de5a5caaa6::t_a240bd7479c40c 27474-27509
+backend/src/services/archive_entry_paths.rs
+  s_7295de5a5caaa6::t_4804c4b6ce1ced 47-50,130-135,149-170,566-626
+changes/unreleased/NNNN-gate-global-pax-path.md
+  s_7295de5a5caaa6::t_d37817260881cd 1-9
+docs/security/scan-on-proxy.md
+  s_7295de5a5caaa6::t_c59ecd54b5ff9c 103-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f15d989df60954f8f46780d09f8a0bba3b1ca348",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
