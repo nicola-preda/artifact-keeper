@@ -1,0 +1,42 @@
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_d016f9aa6591c0 3040,5659,5680-5681,5694,7319-7366
+backend/src/formats/cargo.rs
+  s_7295de5a5caaa6::t_db8d2a87a36572 511-512,959-969
+changes/unreleased/6790-cargo-index-rust-version.md
+  s_7295de5a5caaa6::t_2965f77c2229f9 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "891c58b347e10b49838e20e5b623d40234102f08",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 26,
+        "output_tokens": 4495,
+        "cache_creation_input_tokens": 10605,
+        "cache_read_input_tokens": 2045882
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 26,
+          "output_tokens": 4495,
+          "cache_creation_input_tokens": 10605,
+          "cache_read_input_tokens": 2045882
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
