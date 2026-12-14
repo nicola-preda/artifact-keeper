@@ -1,0 +1,91 @@
+backend/src/api/handlers/npm.rs
+  s_7295de5a5caaa6::t_72bd828eec3483 24000-24025
+backend/src/services/archive_entry_paths.rs
+  s_7295de5a5caaa6::t_8329e589335338 36-39,58-59,152-153,165,167-169,171-174,188-200,867-910
+changes/unreleased/NNNN-gate-trailing-tar-data.md
+  s_7295de5a5caaa6::t_066f13f901c92b 1-9
+docs/security/scan-on-proxy.md
+  s_7295de5a5caaa6::t_2cafa6f4c77c87 109-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "00b1672e99a640e4f2a8dfc356c48c7d8bc5ebfa",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 127,
+    "ai_accepted": 127,
+    "git_diff_deleted_lines": 5,
+    "git_diff_added_lines": 127,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 127,
+        "ai_accepted": 127
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 8,
+        "output_tokens": 2544,
+        "cache_creation_input_tokens": 238929,
+        "cache_read_input_tokens": 709638
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 8,
+          "output_tokens": 2544,
+          "cache_creation_input_tokens": 238929,
+          "cache_read_input_tokens": 709638
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "askuserquestion": 1,
+        "bash": 5,
+        "write": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 556,
+        "cache_creation_input_tokens": 877,
+        "cache_read_input_tokens": 400186
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 556,
+          "cache_creation_input_tokens": 877,
+          "cache_read_input_tokens": 400186
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 8,
+        "output_tokens": 2544,
+        "cache_creation_input_tokens": 238929,
+        "cache_read_input_tokens": 709638
+      }
+    },
+    "origins": [
+      "a35119c1ee79c2140065167e82997e1ab14753e8"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
