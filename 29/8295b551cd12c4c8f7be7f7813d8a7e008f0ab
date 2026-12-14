@@ -30,6 +30,20 @@ scripts/ci/test-resolve-certified-ref.sh
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 149,
+    "ai_accepted": 149,
+    "git_diff_deleted_lines": 613,
+    "git_diff_added_lines": 149,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 149,
+        "ai_accepted": 149
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -77,6 +91,10 @@ scripts/ci/test-resolve-certified-ref.sh
         "cache_read_input_tokens": 3520419
       }
     }
+  },
+  "activity": {
+    "added_sloc": 9,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
