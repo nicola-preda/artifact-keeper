@@ -29,6 +29,20 @@ docs/operations/storage-gc.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 545,
+    "ai_accepted": 545,
+    "git_diff_deleted_lines": 62,
+    "git_diff_added_lines": 545,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 545,
+        "ai_accepted": 545
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -76,6 +90,12 @@ docs/operations/storage-gc.md
         "cache_read_input_tokens": 8980061
       }
     }
+  },
+  "activity": {
+    "added_sloc": 20,
+    "deleted_sloc": 5,
+    "checkpoints": 2,
+    "span_seconds": 184
   },
   "proton_build": "1.7.6-proton.8"
 }
