@@ -1,0 +1,94 @@
+changes/unreleased/7217-repository-delete-permission-rules.md
+  s_7295de5a5caaa6::t_2a46f830599140 1-8
+  s_7295de5a5caaa6::t_d86777c4fa21c9 9
+backend/src/api/handlers/groups.rs
+  s_7295de5a5caaa6::t_36cae777ba45bc 2522-2624
+backend/src/api/handlers/repositories/delete_job.rs
+  s_7295de5a5caaa6::t_f3af861059a70f 1828-1998
+backend/migrations/481_target_permission_rules_delete.sql
+  s_7295de5a5caaa6::t_c4d2c644ba6eb7 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c32689bdfbb2d5252f0c2b33806a4e6f425f01d1",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 358,
+    "ai_accepted": 358,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 358,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 358,
+        "ai_accepted": 358
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 54,
+        "output_tokens": 10283,
+        "cache_creation_input_tokens": 18568,
+        "cache_read_input_tokens": 5245633
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 54,
+          "output_tokens": 10283,
+          "cache_creation_input_tokens": 18568,
+          "cache_read_input_tokens": 5245633
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "bash": 15,
+        "edit": 1,
+        "read": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 192,
+        "output_tokens": 46197,
+        "cache_creation_input_tokens": 175496,
+        "cache_read_input_tokens": 19097490
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 192,
+          "output_tokens": 46197,
+          "cache_creation_input_tokens": 175496,
+          "cache_read_input_tokens": 19097490
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 54,
+        "output_tokens": 10283,
+        "cache_creation_input_tokens": 18568,
+        "cache_read_input_tokens": 5245633
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 1,
+    "deleted_sloc": 2,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
