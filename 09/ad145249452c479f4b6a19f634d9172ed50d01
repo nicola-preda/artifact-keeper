@@ -16,6 +16,20 @@ changes/unreleased/7212-proxy-truncated-chunked-fill.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 9,
+    "ai_accepted": 9,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 9,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 9,
+        "ai_accepted": 9
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -63,6 +77,10 @@ changes/unreleased/7212-proxy-truncated-chunked-fill.md
         "cache_read_input_tokens": 509093
       }
     }
+  },
+  "activity": {
+    "added_sloc": 9,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
