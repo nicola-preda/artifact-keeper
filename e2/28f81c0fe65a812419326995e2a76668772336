@@ -1,0 +1,79 @@
+backend/src/api/route_inventory.txt
+  s_7295de5a5caaa6::t_8d7a321407c8fc 378-385
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e228f81c0fe65a812419326995e2a76668772336",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 8,
+    "ai_accepted": 8,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 8,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 8,
+        "ai_accepted": 8
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 1001,
+        "cache_read_input_tokens": 123972
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 25,
+          "cache_creation_input_tokens": 1001,
+          "cache_read_input_tokens": 123972
+        }
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 272,
+        "output_tokens": 55079,
+        "cache_creation_input_tokens": 323508,
+        "cache_read_input_tokens": 10484124
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 272,
+          "output_tokens": 55079,
+          "cache_creation_input_tokens": 323508,
+          "cache_read_input_tokens": 10484124
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 4,
+        "output_tokens": 25,
+        "cache_creation_input_tokens": 1001,
+        "cache_read_input_tokens": 123972
+      }
+    },
+    "origins": [
+      "252d00bf720799e1e00ee884253f3838c12119ee"
+    ]
+  },
+  "proton_build": "1.7.6-proton.8"
+}
