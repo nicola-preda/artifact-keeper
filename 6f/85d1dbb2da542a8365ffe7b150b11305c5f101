@@ -1,0 +1,33 @@
+backend/src/services/proxy_catalog.rs
+  h_4d0bfcca3c57b7 1048,1074-1085,1095,3001,3006,3059,3065,3162,3167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6f85d1dbb2da542a8365ffe7b150b11305c5f101",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 556,
+        "output_tokens": 124727,
+        "cache_creation_input_tokens": 3797292,
+        "cache_read_input_tokens": 52057810
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 556,
+          "output_tokens": 124727,
+          "cache_creation_input_tokens": 3797292,
+          "cache_read_input_tokens": 52057810
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
