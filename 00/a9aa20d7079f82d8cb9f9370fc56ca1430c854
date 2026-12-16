@@ -28,6 +28,20 @@ docs/operations/proxy-cache-metrics.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 972,
+    "ai_accepted": 972,
+    "git_diff_deleted_lines": 22,
+    "git_diff_added_lines": 972,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 972,
+        "ai_accepted": 972
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -73,6 +87,10 @@ docs/operations/proxy-cache-metrics.md
         "cache_read_input_tokens": 7317301
       }
     }
+  },
+  "activity": {
+    "added_sloc": 7,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
