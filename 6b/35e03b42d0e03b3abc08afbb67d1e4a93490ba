@@ -27,6 +27,20 @@ scripts/ci/layering-baseline.json
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 520,
+    "ai_accepted": 520,
+    "git_diff_deleted_lines": 16,
+    "git_diff_added_lines": 520,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 520,
+        "ai_accepted": 520
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -72,6 +86,12 @@ scripts/ci/layering-baseline.json
         "cache_read_input_tokens": 1418470
       }
     }
+  },
+  "activity": {
+    "added_sloc": 14,
+    "deleted_sloc": 4,
+    "checkpoints": 2,
+    "span_seconds": 383
   },
   "proton_build": "1.7.6-proton.8"
 }
