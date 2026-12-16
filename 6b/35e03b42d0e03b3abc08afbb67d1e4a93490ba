@@ -1,0 +1,77 @@
+changes/unreleased/7226-env-proxy-resolves-destinations.md
+  s_7295de5a5caaa6::t_71ad693f31b07f 1-3,5,7-8
+  s_7295de5a5caaa6::t_9a16ea516d0339 4,6,9-10
+.env.example
+  s_7295de5a5caaa6::t_b68d6c2d4504c9 1489-1512
+backend/src/services/env_proxy_guard.rs
+  s_7295de5a5caaa6::t_daabe221008335 35-44,123-184,199-206,235-237,244-247,264,306-307,325-360
+backend/src/services/http_client.rs
+  s_7295de5a5caaa6::t_644e456be73ff9 77-80,83-86,91-109,750,1379-1384,1563,1575,2405-2719,3091-3095,3108
+docs/air-gapped.md
+  s_7295de5a5caaa6::t_9b2224909c7c8d 378-379
+scripts/ci/layering-baseline.json
+  s_7295de5a5caaa6::t_325569ebf07c54 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6b35e03b42d0e03b3abc08afbb67d1e4a93490ba",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 32,
+        "output_tokens": 7931,
+        "cache_creation_input_tokens": 24191,
+        "cache_read_input_tokens": 1418470
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 32,
+          "output_tokens": 7931,
+          "cache_creation_input_tokens": 24191,
+          "cache_read_input_tokens": 1418470
+        }
+      },
+      "tool_uses": {
+        "agent": 2,
+        "bash": 5
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 14,
+        "output_tokens": 7735,
+        "cache_creation_input_tokens": 434951,
+        "cache_read_input_tokens": 1251162
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 14,
+          "output_tokens": 7735,
+          "cache_creation_input_tokens": 434951,
+          "cache_read_input_tokens": 1251162
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 32,
+        "output_tokens": 7931,
+        "cache_creation_input_tokens": 24191,
+        "cache_read_input_tokens": 1418470
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
