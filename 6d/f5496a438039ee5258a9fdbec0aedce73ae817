@@ -1,0 +1,57 @@
+backend/src/api/handlers/composer.rs
+  s_7295de5a5caaa6::t_7fd082938e0032 6241-6265
+backend/src/api/handlers/goproxy.rs
+  s_7295de5a5caaa6::t_b42cad18be0744 6469-6508
+backend/src/services/cache_classifier.rs
+  s_7295de5a5caaa6::t_82626b5e35b045 1134-1201,1569-1606,1713-1771
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_507d4980853741 13290-13291
+changes/unreleased/7237-age-policy-more-listings.md
+  s_7295de5a5caaa6::t_493246445c7bda 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6df5496a438039ee5258a9fdbec0aedce73ae817",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 16,
+        "output_tokens": 1560,
+        "cache_creation_input_tokens": 5908,
+        "cache_read_input_tokens": 567116
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 16,
+          "output_tokens": 1560,
+          "cache_creation_input_tokens": 5908,
+          "cache_read_input_tokens": 567116
+        }
+      },
+      "tool_uses": {
+        "bash": 3
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 16,
+        "output_tokens": 1560,
+        "cache_creation_input_tokens": 5908,
+        "cache_read_input_tokens": 567116
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
