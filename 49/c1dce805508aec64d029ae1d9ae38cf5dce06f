@@ -16,6 +16,20 @@ changes/unreleased/6795-s3-multipart-part-size.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 433,
+    "ai_additions": 5,
+    "ai_accepted": 5,
+    "git_diff_deleted_lines": 65,
+    "git_diff_added_lines": 438,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 5,
+        "ai_accepted": 5
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
