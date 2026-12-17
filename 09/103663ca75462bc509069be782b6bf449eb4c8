@@ -24,6 +24,20 @@ changes/unreleased/5844-list-sort-users-groups.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 256,
+    "ai_accepted": 256,
+    "git_diff_deleted_lines": 315,
+    "git_diff_added_lines": 256,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 256,
+        "ai_accepted": 256
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -69,6 +83,11 @@ changes/unreleased/5844-list-sort-users-groups.md
         "cache_read_input_tokens": 3263564
       }
     }
+  },
+  "activity": {
+    "added_sloc": 64,
+    "checkpoints": 2,
+    "span_seconds": 47
   },
   "proton_build": "1.7.6-proton.8"
 }
