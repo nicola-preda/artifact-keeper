@@ -1,0 +1,100 @@
+backend/src/services/cache_classifier.rs
+  s_7295de5a5caaa6::t_805b0bfbcf3242 1112-1115,1136-1139,1203-1259,1564-1604,1705-1760
+backend/src/api/route_inventory.txt
+  s_7295de5a5caaa6::t_236c6845cfceed 1319
+changes/unreleased/7232-age-policy-nuget-terraform-listings.md
+  s_7295de5a5caaa6::t_c34c2424f8abfb 10
+  s_7295de5a5caaa6::t_573cbacd6ef094 1-9
+backend/src/api/handlers/nuget.rs
+  s_7295de5a5caaa6::t_17ef5dcf2d6b5b 4962-4971,4983-4987,15167-15461
+backend/src/api/handlers/terraform.rs
+  s_7295de5a5caaa6::t_96a63958015e8e 3221-3283,3463,3540,4167-4169,4171,4180-4187,4192,4206-4207,4209-4216,8525-8743
+  s_7295de5a5caaa6::t_5194cc324ffb54 1983-1985,1987-1988,1990-1991,1993-1999
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5a5c930f1b59a67944d6aaeb09891971d03575de",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 804,
+    "ai_accepted": 804,
+    "git_diff_deleted_lines": 45,
+    "git_diff_added_lines": 804,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 804,
+        "ai_accepted": 804
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 142,
+        "output_tokens": 31370,
+        "cache_creation_input_tokens": 149419,
+        "cache_read_input_tokens": 10320207
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 142,
+          "output_tokens": 31370,
+          "cache_creation_input_tokens": 149419,
+          "cache_read_input_tokens": 10320207
+        }
+      },
+      "tool_uses": {
+        "agent": 4,
+        "bash": 37,
+        "sendmessage": 1,
+        "taskstop": 1,
+        "toolsearch": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 1080,
+        "output_tokens": 347626,
+        "cache_creation_input_tokens": 2999064,
+        "cache_read_input_tokens": 86051213
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 1080,
+          "output_tokens": 347626,
+          "cache_creation_input_tokens": 2999064,
+          "cache_read_input_tokens": 86051213
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 142,
+        "output_tokens": 31370,
+        "cache_creation_input_tokens": 149419,
+        "cache_read_input_tokens": 10320207
+      }
+    },
+    "origins": [
+      "fa3b55264e1953cad5f63f08d5db00ee56e7b5f5"
+    ]
+  },
+  "activity": {
+    "added_sloc": 9,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
