@@ -1,0 +1,72 @@
+backend/src/api/handlers/tree.rs
+  s_7295de5a5caaa6::t_60f946eb3a510f 159-275,356-363,372,374-386,390,395,398,401-422,432-433,435,437-443,539-540,550-572,574-633,638,642-643,646-651,653,1879-2277
+changes/unreleased/7274-tree-virtual-members.md
+  s_7295de5a5caaa6::t_a9d5ce32bbc900 1-5
+backend/src/api/handlers/mcp.rs
+  s_7295de5a5caaa6::t_6326db7030a9a7 5617-5659
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_495af42b7bab19 14635
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a681b661e97a2940e21902b38339383f46670996",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 717,
+    "ai_accepted": 717,
+    "git_diff_deleted_lines": 200,
+    "git_diff_added_lines": 717,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 717,
+        "ai_accepted": 717
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 50,
+        "output_tokens": 8728,
+        "cache_creation_input_tokens": 23147,
+        "cache_read_input_tokens": 3661625
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 50,
+          "output_tokens": 8728,
+          "cache_creation_input_tokens": 23147,
+          "cache_read_input_tokens": 3661625
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "askuserquestion": 1,
+        "bash": 9,
+        "workflow": 1
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 50,
+        "output_tokens": 8728,
+        "cache_creation_input_tokens": 23147,
+        "cache_read_input_tokens": 3661625
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
