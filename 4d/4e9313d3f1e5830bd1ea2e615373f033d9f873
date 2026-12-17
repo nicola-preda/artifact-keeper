@@ -16,6 +16,20 @@ changes/unreleased/7252-debian-dists-hold-status.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 33,
+    "ai_additions": 5,
+    "ai_accepted": 5,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 38,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 5,
+        "ai_accepted": 5
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
