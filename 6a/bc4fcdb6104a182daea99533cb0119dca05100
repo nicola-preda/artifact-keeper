@@ -1,0 +1,111 @@
+backend/src/services/auth_service.rs
+  s_7295de5a5caaa6::t_b96258e4317180 5906-5907
+backend/src/api/handlers/test_db_helpers.rs
+  s_7295de5a5caaa6::t_abcfb85525608a 849
+backend/src/services/cache_classifier.rs
+  s_7295de5a5caaa6::t_3bde2e7c69bde7 343-349,975-986,1800-1834
+docs/terraform-registry.md
+  s_7295de5a5caaa6::t_0facb37dc63d4d 175-186
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_0165fb69334a2c 24750-24751
+  s_7295de5a5caaa6::t_ee9e5cf5e0c47f 3628-3653
+backend/src/api/handlers/terraform.rs
+  s_7295de5a5caaa6::t_894a187e0acecc 513,620,672-680,998-1000,1020-1031,1056-1145,1265-1267,1317-1319,1324,1327,1335,1350,1372-1374,1376-1387,1390-1420,1423-1472,1484-1526,1529,1531-1574,1576-1577,1588-1619,1621-1635,1645-1653,1657-1771,1863,1930,4528-4530,4541,8072-8810
+.env.example
+  s_7295de5a5caaa6::t_3d2a3867fd80b2 341-346
+changes/unreleased/7310-terraform-remote-module-cache.md
+  s_7295de5a5caaa6::t_21f62a5c1a2ae8 1-6
+backend/tests/composer_packages_index_tests.rs
+  s_7295de5a5caaa6::t_7be594d476097e 96-97
+backend/src/services/ldap_service.rs
+  s_7295de5a5caaa6::t_5a924c263b170a 1438-1439
+backend/src/config.rs
+  s_7295de5a5caaa6::t_74b59ce751e7c7 494-496,1279-1286,2237,2413,2727-2731
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_5b99132e010603 8682-8687,9099,9107-9112,9156,9160-9182,9229,9262,9287,9319,9334,9397,9435,9958,9967,10026-10031,10521,10548,11305-11365,13412,13427,24752-24760,24848
+backend/src/api/handlers/conan.rs
+  s_7295de5a5caaa6::t_910b0030a3c4de 5551-5552
+backend/tests/incus_upload_tests.rs
+  s_7295de5a5caaa6::t_39eda46e2ba5e7 84-85
+backend/src/services/oidc_service.rs
+  s_7295de5a5caaa6::t_7e46a3ea7f4867 948-949,1144-1145
+backend/src/api/route_inventory.txt
+  s_7295de5a5caaa6::t_749090a26a6d12 1509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6abc4fcdb6104a182daea99533cb0119dca05100",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 1495,
+    "ai_accepted": 1495,
+    "git_diff_deleted_lines": 41,
+    "git_diff_added_lines": 1495,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 1495,
+        "ai_accepted": 1495
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 8,
+        "output_tokens": 2815,
+        "cache_creation_input_tokens": 8432,
+        "cache_read_input_tokens": 455391
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 8,
+          "output_tokens": 2815,
+          "cache_creation_input_tokens": 8432,
+          "cache_read_input_tokens": 455391
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "bash": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 38,
+        "output_tokens": 8987,
+        "cache_creation_input_tokens": 723103,
+        "cache_read_input_tokens": 4881002
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 38,
+          "output_tokens": 8987,
+          "cache_creation_input_tokens": 723103,
+          "cache_read_input_tokens": 4881002
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 8,
+        "output_tokens": 2815,
+        "cache_creation_input_tokens": 8432,
+        "cache_read_input_tokens": 455391
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
