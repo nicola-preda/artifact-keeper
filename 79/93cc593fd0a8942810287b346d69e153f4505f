@@ -1,0 +1,119 @@
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_da1df51dad7dca 9618-9676
+  s_7295de5a5caaa6::t_7e2779c2f73c54 2834-2838,2846,2864-2890,9677-9680
+  s_7295de5a5caaa6::t_77ddd23bc94286 9681-9725
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_d4695f8789794f 1178-1179,4528,20401-20505
+  s_7295de5a5caaa6::t_0ed52e4a976756 9283-9305
+  s_7295de5a5caaa6::t_53ea421579a19d 1089-1092,1130-1131,1143-1145,1156-1159,1163,1165-1177,1180-1199,1243-1245,4618-4627,4629,4635-4638,5119,5181,10242,17677,20506-20509,21099
+changes/unreleased/7320-virtual-member-digest-gate.md
+  s_7295de5a5caaa6::t_26f25ae9b6e61f 1-5,7-8,10
+  s_7295de5a5caaa6::t_1ba0d3fa9974dd 6,11
+  s_7295de5a5caaa6::t_f697f412d67b0b 9
+backend/src/api/handlers/debian.rs
+  s_7295de5a5caaa6::t_b8a9df976459f1 1871-1889,4053-4062,4067,4306-4325,4330,9001-9097,10829-10897
+backend/src/api/handlers/maven.rs
+  s_7295de5a5caaa6::t_2ecf740ec0d755 1345-1367,4926-4932,4956,5017,20551-20695
+backend/src/api/handlers/npm.rs
+  s_7295de5a5caaa6::t_fa595f993d8d35 1720,1730-1737,1739-1742,1751-1754,5849-5851,5858-5863,6001-6005,6016,25776-25785,25786-25864,25880,25882-26048
+  s_7295de5a5caaa6::t_0cc047970cb0d4 1721-1729,1738,1743-1750,25865-25879,25881
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_199de60d52449d 27-28,3628-3658,5256,5376,5398-5454,5486,5540-5541,5550,5565,5602,5615-5616,5622,5637,5655-5657,5666,5809-5817,5819-5826,22125,22252,35975-36148
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_1f4c65d6a9b4da 6450-6456,6463,50982-51093
+  s_7295de5a5caaa6::t_0792378494e06f 23796-23798,23808-23827,24335-24339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7993cc593fd0a8942810287b346d69e153f4505f",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 1310,
+    "ai_accepted": 1310,
+    "git_diff_deleted_lines": 47,
+    "git_diff_added_lines": 1310,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 1310,
+        "ai_accepted": 1310
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 226,
+        "output_tokens": 55246,
+        "cache_creation_input_tokens": 439293,
+        "cache_read_input_tokens": 18495990
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 226,
+          "output_tokens": 55246,
+          "cache_creation_input_tokens": 439293,
+          "cache_read_input_tokens": 18495990
+        }
+      },
+      "tool_uses": {
+        "agent": 7,
+        "askuserquestion": 3,
+        "bash": 47,
+        "sendmessage": 7,
+        "write": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 1304,
+        "output_tokens": 383597,
+        "cache_creation_input_tokens": 10372253,
+        "cache_read_input_tokens": 187581286
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 1304,
+          "output_tokens": 383597,
+          "cache_creation_input_tokens": 10372253,
+          "cache_read_input_tokens": 187581286
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 226,
+        "output_tokens": 55246,
+        "cache_creation_input_tokens": 439293,
+        "cache_read_input_tokens": 18495990
+      }
+    },
+    "origins": [
+      "25900fb6be81765d8e8177ee6850bf1a3e55c758",
+      "59a13d7f4bc3601a9ea28aeaa8d70346a40edcf2",
+      "6b1db15a15578c73597c85eab212fd78c9d64e23",
+      "8d6ab4b7b457cb39e13f97495f703f9a9257b1d1",
+      "b6ec36aced21ccf53b8de1796b093247ab8ff16b",
+      "feae7729e1b255df817d576f17a191d3c5e5ad41"
+    ]
+  },
+  "activity": {
+    "added_sloc": 332,
+    "deleted_sloc": 18,
+    "checkpoints": 7,
+    "span_seconds": 946
+  },
+  "proton_build": "1.7.6-proton.8"
+}
