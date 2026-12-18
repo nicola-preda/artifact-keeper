@@ -1,0 +1,135 @@
+backend/src/api/handlers/rubygems.rs
+  s_7295de5a5caaa6::t_cdde7c5003271f 4852-4869
+backend/src/api/handlers/pypi.rs
+  s_7295de5a5caaa6::t_50ea29b4c96dfb 28215-28239
+backend/src/api/handlers/npm.rs
+  s_7295de5a5caaa6::t_4e7a19b251ee65 6190-6193,24313-24348
+backend/src/formats/helm.rs
+  s_7295de5a5caaa6::t_8d137bee28120f 201
+backend/src/services/helm_lint_checker.rs
+  s_7295de5a5caaa6::t_1b5e3f80b96f9c 177
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_374c3a9b7e7cbe 10778-10801
+docs/security/scan-on-proxy.md
+  s_7295de5a5caaa6::t_79e69240cf0c17 123-131
+backend/src/util/mod.rs
+  s_7295de5a5caaa6::t_a543869e56ada4 8
+backend/src/formats/pacman.rs
+  s_7295de5a5caaa6::t_77b12e74766451 410
+backend/src/services/archive_entry_paths.rs
+  s_7295de5a5caaa6::t_e26a2a75768582 29-33,55,213-216,225,228-230,238,283,315,321,336-339,1216-1340
+backend/src/api/handlers/protobuf.rs
+  s_7295de5a5caaa6::t_a1d322ee84df98 1068
+backend/src/api/handlers/conda.rs
+  s_7295de5a5caaa6::t_4c47d5e4f4e546 8479,8757,28839-28880
+backend/src/services/scanner_service.rs
+  s_7295de5a5caaa6::t_186656e1f613eb 4744-4746
+backend/src/api/handlers/pub_registry.rs
+  s_7295de5a5caaa6::t_d519989fd09245 2773-2868,3003-3027
+backend/src/api/handlers/alpine.rs
+  s_7295de5a5caaa6::t_ea3f5511d5c60c 338,1035
+backend/src/formats/cargo.rs
+  s_7295de5a5caaa6::t_81e73d113ceaa8 185
+backend/src/api/handlers/proxy_scan_archive.rs
+  s_7295de5a5caaa6::t_86e10461663db5 720
+backend/src/formats/protobuf.rs
+  s_7295de5a5caaa6::t_e7f5fed9659518 124,158
+backend/src/formats/npm.rs
+  s_7295de5a5caaa6::t_4137e1848b5045 132
+backend/src/services/oci_rootfs.rs
+  s_7295de5a5caaa6::t_6a309ec3a1a735 466-467
+changes/unreleased/7281-tar-long-names-scan-gate.md
+  s_7295de5a5caaa6::t_87bdf83ab6e778 1-9
+backend/src/formats/pypi.rs
+  s_7295de5a5caaa6::t_6bd99692b7e32e 379
+backend/src/util/tar_members.rs
+  s_7295de5a5caaa6::t_6e6961155ade45 397-401,404-426,432
+  s_7295de5a5caaa6::t_dbf5c8fa7b7d81 1-396,402-403,433
+  s_7295de5a5caaa6::t_f6d03cb9868e75 427-431,434-456
+backend/src/util/bounded_archive.rs
+  s_7295de5a5caaa6::t_9dc7a72e504fa8 1294-1295
+backend/src/api/handlers/debian.rs
+  s_7295de5a5caaa6::t_d96106080cf5e6 5502
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1b302d55a4b152a8ee1da4950078f60016c09075",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 914,
+    "ai_accepted": 914,
+    "git_diff_deleted_lines": 52,
+    "git_diff_added_lines": 914,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 914,
+        "ai_accepted": 914
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 14,
+        "output_tokens": 5098,
+        "cache_creation_input_tokens": 14170,
+        "cache_read_input_tokens": 731958
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 14,
+          "output_tokens": 5098,
+          "cache_creation_input_tokens": 14170,
+          "cache_read_input_tokens": 731958
+        }
+      },
+      "tool_uses": {
+        "agent": 1,
+        "askuserquestion": 1,
+        "bash": 3
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 548,
+        "output_tokens": 226046,
+        "cache_creation_input_tokens": 527495,
+        "cache_read_input_tokens": 59674210
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 548,
+          "output_tokens": 226046,
+          "cache_creation_input_tokens": 527495,
+          "cache_read_input_tokens": 59674210
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 14,
+        "output_tokens": 5098,
+        "cache_creation_input_tokens": 14170,
+        "cache_read_input_tokens": 731958
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 395,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
