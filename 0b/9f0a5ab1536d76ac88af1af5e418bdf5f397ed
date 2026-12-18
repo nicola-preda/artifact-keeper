@@ -65,6 +65,20 @@ docs/security/scan-on-proxy.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 911,
+    "ai_accepted": 911,
+    "git_diff_deleted_lines": 52,
+    "git_diff_added_lines": 911,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 911,
+        "ai_accepted": 911
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -111,6 +125,10 @@ docs/security/scan-on-proxy.md
         "cache_read_input_tokens": 731958
       }
     }
+  },
+  "activity": {
+    "added_sloc": 395,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
