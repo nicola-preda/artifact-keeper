@@ -1,0 +1,82 @@
+backend/src/services/lifecycle_service.rs
+  s_7295de5a5caaa6::t_4613907a858901 28-29,32-35,50-51,179-227,245-247,252-256,258,261,264,415,425-426,602,683-685,687-696,760,763,766-770,773-774,777-782,829,843-845,854,1182-1242,1247-1252,1254-1255,1268-1270,1276,1320-1323,1325-1332,1338,1343,1354-1359,1389-1392,1419-1420,1494-1497,1502,2418,2560,2635
+backend/src/services/lifecycle_service/conditions.rs
+  s_7295de5a5caaa6::t_c4974b3f5c8f5a 8,139-140,143,148-149
+backend/src/services/lifecycle_service/conditions/tests.rs
+  s_7295de5a5caaa6::t_55565d20b1f0bf 196
+backend/src/services/lifecycle_service/policy_scope_tests.rs
+  s_7295de5a5caaa6::t_3104df0e75d2ea 188-200,207,584-919
+backend/src/services/lifecycle_service/proxy_cache.rs
+  s_7295de5a5caaa6::t_03b8842e7b1d40 19-21,101-108
+backend/src/services/lifecycle_service/proxy_cache/tests.rs
+  s_7295de5a5caaa6::t_4d9b17aecc04a5 93-102,779-789
+changes/unreleased/7223-lifecycle-labels.md
+  s_7295de5a5caaa6::t_48ed3f2e7d3485 1-9
+docs/lifecycle-policy-assignments.md
+  s_7295de5a5caaa6::t_fa958419cd6b07 20-30,33-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bcb45117748f6bf7866ee126f39873575d83e9d3",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 104,
+        "output_tokens": 25654,
+        "cache_creation_input_tokens": 127116,
+        "cache_read_input_tokens": 7004084
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 104,
+          "output_tokens": 25654,
+          "cache_creation_input_tokens": 127116,
+          "cache_read_input_tokens": 7004084
+        }
+      },
+      "tool_uses": {
+        "agent": 3,
+        "askuserquestion": 3,
+        "bash": 32,
+        "workflow": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 326,
+        "output_tokens": 121532,
+        "cache_creation_input_tokens": 1197317,
+        "cache_read_input_tokens": 23109210
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 326,
+          "output_tokens": 121532,
+          "cache_creation_input_tokens": 1197317,
+          "cache_read_input_tokens": 23109210
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 104,
+        "output_tokens": 25654,
+        "cache_creation_input_tokens": 127116,
+        "cache_read_input_tokens": 7004084
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
