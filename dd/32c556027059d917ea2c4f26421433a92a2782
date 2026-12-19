@@ -1,0 +1,37 @@
+backend/src/api/handlers/npm.rs
+  h_4d0bfcca3c57b7 1722-1730,1739,1742,1744-1745,1748-1770,14475-14479,14496-14497,14514,14519-14527,25913-25917,25970-25995
+backend/src/api/handlers/proxy_helpers.rs
+  h_4d0bfcca3c57b7 36050-36052,36084
+backend/src/services/proxy_service.rs
+  h_4d0bfcca3c57b7 1092,1130,1143,4628-4666,20464,20467,20469,20476,20486
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dd32c556027059d917ea2c4f26421433a92a2782",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 396,
+        "output_tokens": 116524,
+        "cache_creation_input_tokens": 1959653,
+        "cache_read_input_tokens": 41241921
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 396,
+          "output_tokens": 116524,
+          "cache_creation_input_tokens": 1959653,
+          "cache_read_input_tokens": 41241921
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
