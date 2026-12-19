@@ -1,0 +1,58 @@
+changes/unreleased/NNNN-maven-remote-component-totals.md
+  s_7295de5a5caaa6::t_315d58662a3365 6,9-10
+  s_7295de5a5caaa6::t_e82283f31ca5cb 1-5,7-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c874e67448f6b0ae847e9a394a74e3e13b52bd05",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": null
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 409,
+    "ai_additions": 10,
+    "ai_accepted": 10,
+    "git_diff_deleted_lines": 18,
+    "git_diff_added_lines": 419,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 10,
+        "ai_accepted": 10
+      }
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 102,
+        "output_tokens": 19572,
+        "cache_creation_input_tokens": 302662,
+        "cache_read_input_tokens": 17879805
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 102,
+          "output_tokens": 19572,
+          "cache_creation_input_tokens": 302662,
+          "cache_read_input_tokens": 17879805
+        }
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 3,
+    "deleted_sloc": 2,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
