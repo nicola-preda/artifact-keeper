@@ -15,6 +15,15 @@ backend/src/services/proxy_service.rs
       "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 135,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 43,
+    "git_diff_added_lines": 135,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
