@@ -1,0 +1,59 @@
+changes/unreleased/7349-maven-remote-component-totals.md
+  s_7295de5a5caaa6::t_fe0d5fae0dc1b3 1-10
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_e0a14f1e35a22a 10369-10372,10387,10393-10396,10398-10399,10446,10616,10622,10647,10649-10655,10659-10742,10761-10765,10776-10777,10779-10782,10810-10814,10822-10826,10828-10830,10832,10840-10841,10847-10853,18904-18963,18975,19000,19016,19031,45799-45984
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "f400eee2f7ce11d7048e4ea8a28ef78961895224",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 20,
+    "ai_additions": 400,
+    "ai_accepted": 400,
+    "git_diff_deleted_lines": 18,
+    "git_diff_added_lines": 420,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 400,
+        "ai_accepted": 400
+      }
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 102,
+        "output_tokens": 19572,
+        "cache_creation_input_tokens": 302662,
+        "cache_read_input_tokens": 17879805
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 102,
+          "output_tokens": 19572,
+          "cache_creation_input_tokens": 302662,
+          "cache_read_input_tokens": 17879805
+        }
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 3,
+    "deleted_sloc": 2,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
