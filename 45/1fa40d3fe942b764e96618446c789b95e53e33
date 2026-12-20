@@ -1,0 +1,85 @@
+changes/unreleased/7356-wasmtime-rustsec.md
+  s_7295de5a5caaa6::t_55637144629fc8 1-9
+Cargo.toml
+  s_7295de5a5caaa6::t_99ab36e9a5808f 218-219
+Cargo.lock
+  s_7295de5a5caaa6::t_2817a40c407c6a 1773,1775,1782,1784,1791,1793,1801,1803,1812,1814,1843,1845,1856,1858,1862,1864,1871,1873,1883,1885,1896,1898,1902,1904,1913,1915,6143,6145,6155,6157,9490,9492,9542,9544,9573,9575,9593,9595,9608,9610,9614,9616,9626,9628,9652,9654,9666,9668,9678,9680,9689,9691,9701,9703,9712,9714,9726,9728,9751,9753,9876,9878,9890,9892,9904,9906
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "451fa40d3fe942b764e96618446c789b95e53e33",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 11,
+    "ai_accepted": 11,
+    "git_diff_deleted_lines": 2,
+    "git_diff_added_lines": 11,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 11,
+        "ai_accepted": 11
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 156,
+        "output_tokens": 27991,
+        "cache_creation_input_tokens": 236566,
+        "cache_read_input_tokens": 8901407
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 156,
+          "output_tokens": 27991,
+          "cache_creation_input_tokens": 236566,
+          "cache_read_input_tokens": 8901407
+        }
+      },
+      "tool_uses": {
+        "bash": 54,
+        "sendmessage": 1,
+        "toolsearch": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 188,
+        "output_tokens": 46137,
+        "cache_creation_input_tokens": 455690,
+        "cache_read_input_tokens": 33408517
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 188,
+          "output_tokens": 46137,
+          "cache_creation_input_tokens": 455690,
+          "cache_read_input_tokens": 33408517
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 156,
+        "output_tokens": 27991,
+        "cache_creation_input_tokens": 236566,
+        "cache_read_input_tokens": 8901407
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
