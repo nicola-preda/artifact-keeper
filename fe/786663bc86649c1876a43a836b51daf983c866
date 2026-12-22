@@ -1,0 +1,166 @@
+.env.example
+  s_7295de5a5caaa6::t_ff8a347778f09a 1889
+.trivyignore
+  s_7295de5a5caaa6::t_8d0d1af100e961 8-9,12,16
+Cargo.lock
+  s_7295de5a5caaa6::t_e6fd665f144175 1773,1775,1782,1784,1791,1793,1801,1803,1812,1814,1843,1845,1856,1858,1862,1864,1871,1873,1883,1885,1896,1898,1902,1904,1913,1915,6143,6145,6155,6157,9490,9492,9542,9544,9573,9575,9593,9595,9608,9610,9614,9616,9626,9628,9652,9654,9666,9668,9678,9680,9689,9691,9701,9703,9712,9714,9726,9728,9751,9753,9876,9878,9890,9892,9904,9906
+Cargo.toml
+  s_7295de5a5caaa6::t_8f4657d7c1d9a6 218-219
+backend/migrations/483_scan_results_os_package_not_graded.sql
+  s_7295de5a5caaa6::t_15c02fd06ca428 1-93
+backend/migrations/484_scan_results_source_scan_id_index.sql
+  s_7295de5a5caaa6::t_0007ec620a1a60 1-16
+backend/migrations/485_cve_history_scan_result_id_index.sql
+  s_7295de5a5caaa6::t_bd77344227f6f0 1-13
+backend/src/api/handlers/approval.rs
+  s_7295de5a5caaa6::t_bb4341f7222cd4 23,32-34,515-518,530-531,544-546,556-559,568,572-585,596-612,771-772,774,783,945-952,1465-1506,1592-1594,1596,1607,3107-3114,3203-3210
+backend/src/api/handlers/conan.rs
+  s_7295de5a5caaa6::t_6f666da1fa897e 532-536,568-569,4225-4227,4229-4240,5273-5280,7135-7200
+backend/src/api/handlers/credential_scope_router_tests.rs
+  s_7295de5a5caaa6::t_6d80110c32d19b 1-1908
+backend/src/api/handlers/credential_scope_tests.rs
+  s_7295de5a5caaa6::t_9d258c6db9666a 1-963
+backend/src/api/handlers/groups.rs
+  s_7295de5a5caaa6::t_b14ab49c6220fe 123-161,459-467,669-677,763-771,906-914,984-992,3063-3407
+backend/src/api/handlers/mod.rs
+  s_7295de5a5caaa6::t_fcbeeedcb270ca 573-584
+backend/src/api/handlers/nuget.rs
+  s_7295de5a5caaa6::t_5d0099bd1ecd39 4962-4971,4983-4987,15167-15461
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_5fe3bc7ef2a17a 12473-12486,14097-14106,49520-49621
+backend/src/api/handlers/packages.rs
+  s_7295de5a5caaa6::t_e606d7156eb268 96-110,112-129,334,534,661,1902-1931
+backend/src/api/handlers/promotion.rs
+  s_7295de5a5caaa6::t_4cb53e96d7addf 16-17,534-536,539,545-566,573-589,658-671,697,712-716,736-796,828-842,848,851-852,2209-2212,2216-2221,2753-2755,2758-2759,2761-2768,3191-3193,3760-3762,6853-6854,7063-7136,8257-9147
+backend/src/api/handlers/promotion_rules.rs
+  s_7295de5a5caaa6::t_b1936673b653a4 15,239,254-256,279,285-288,359,367-368,400,407-408,924-1031
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_74bdc0591937cf 13034-13040,13044-13046,13052,13059,13065,13082-13083,13101-13109,13129,13141-13145,13209-13210,17229-17238,17298,17487-17551
+backend/src/api/handlers/proxy_scan_archive.rs
+  s_7295de5a5caaa6::t_2eab3518910283 42-44,1603-2059
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_a1322d4a728585 100,355-357,4951-4964,7272-7277,41189-41194
+backend/src/api/handlers/repositories/delete_job.rs
+  s_7295de5a5caaa6::t_82f8d9e4160e4e 678-688,693-751,767-779,790,973-981,992,998,1020,1022,1028,1031,1041-1078,1080,1085-1090,1092-1097,1529-1635,1748-1837
+backend/src/api/handlers/sbom.rs
+  s_7295de5a5caaa6::t_6bedd8c5f11973 15-19,30,33-50,814-817,1105-1106,1173,1179-1182,1388,1472,1500,1671-1673,1680,1684,1686,1688-1703,1729,1736-1748,1847-1848,1852,1857-1869,1876-1877,1885,1892-1900,2374-2409,6234-6356
+backend/src/api/handlers/security.rs
+  s_7295de5a5caaa6::t_aff82e98204cd3 44-61,115-118,1281,1529,1555,1557,1560-1568,1631,1743-1767,1821,2613,2615,2618-2629,2648,2689,2691,2696-2712,2732,2783,2805-3204,4452-4457,4518-4529,4551-4559,4662-4667,4678-4743,4745-4747,4749-4756,4832-4833,4876-4877,4926-4930,4944-4951,4953,7187-7204,7206-7209,7212-7213,7215-7219,7221-7784,7835-7842,7976-8041,8049-8052,8054,8057,8066-8068,8073-8074,8096,11770-11780,11782-11783,11794-11821
+backend/src/api/handlers/terraform.rs
+  s_7295de5a5caaa6::t_37205c2bbb299b 1983-1985,1987-1988,1990-1991,1993-1999,3221-3283,3463,3540,4167-4169,4171,4180-4187,4192,4206-4207,4209-4216,8525-8743
+backend/src/api/route_inventory.txt
+  s_7295de5a5caaa6::t_9b84372d5af83a 607-608,1321
+backend/src/migration_repair.rs
+  s_7295de5a5caaa6::t_c192014dd925cf 613-614
+backend/src/services/artifact_service.rs
+  s_7295de5a5caaa6::t_321e9ead16a58e 686-689
+backend/src/services/backup_service.rs
+  s_7295de5a5caaa6::t_23da617473340e 1384-1386,1437-1448,1568-1653,3199-3202,3300-3306,3316-3317,3320-3321,3325-3330,3350-3368,3372-3377,3394-3403,3431-3445,3449-3490,3950-3953
+backend/src/services/backup_service/changed_object_tests.rs
+  s_7295de5a5caaa6::t_e8b964454402a4 1-528
+backend/src/services/cache_classifier.rs
+  s_7295de5a5caaa6::t_d32477ef3bbdce 1112-1115,1136-1139,1271-1327,1632-1672,1811-1866
+backend/src/services/finding_acknowledgements.rs
+  s_7295de5a5caaa6::t_5a0436f0696dbf 357,1224-1241,1244-1253,1259,1265-1266
+backend/src/services/mod.rs
+  s_7295de5a5caaa6::t_be3ad2f8bf717c 111,154
+backend/src/services/open_findings.rs
+  s_7295de5a5caaa6::t_6a65e5a9f8f849 63-80,123,127,247-252,260-324
+backend/src/services/os_package_metadata.rs
+  s_7295de5a5caaa6::t_2b2acd2b5f2c7d 1-878
+backend/src/services/policy_service.rs
+  s_7295de5a5caaa6::t_81d1a4986bff87 1142-1150,1772,2136-2688
+backend/src/services/promotion_policy_service.rs
+  s_7295de5a5caaa6::t_a66eb7401a1e16 13,906-908,910-913,2743-2867
+backend/src/services/promotion_rule_service.rs
+  s_7295de5a5caaa6::t_5612b9d24cf198 14,401-404,406-409,423-424,611-613,615-618,1127-1219
+backend/src/services/proxy_scan_service.rs
+  s_7295de5a5caaa6::t_b5e9679d190693 850-855,858-860,2512-2557
+backend/src/services/quality_check_service.rs
+  s_7295de5a5caaa6::t_54d1c521e4e0aa 442-456,500-509,759-783,1657-2001
+backend/src/services/quarantine_service.rs
+  s_7295de5a5caaa6::t_768720b750def2 1606,1684-1717,1939-1965
+backend/src/services/repository_service.rs
+  s_7295de5a5caaa6::t_e9df991ee989c2 369-372,2203-2205,2207-2208
+backend/src/services/scan_result_retention.rs
+  s_7295de5a5caaa6::t_ac0f2e685e8739 1-441
+backend/src/services/scan_result_service.rs
+  s_7295de5a5caaa6::t_c6923dc792325d 1051,1795-1798,1808,1821-1825,6568-6688
+backend/src/services/scan_state.rs
+  s_7295de5a5caaa6::t_2a1c84df8aacb1 47-75,78,97,157-229,238,254-263,306-308,319-322,335,395-493,554,770
+backend/src/services/scanner_service.rs
+  s_7295de5a5caaa6::t_9d3c98fc3490ca 3362-3425,3535-3537,3539,5656,5748-5764,5803-5827,10760-10820,10968-10970,11288,11583-11607,11611-11618,11826-11839,17901-17902,17904,17930,19671-19787,36204-36548
+backend/src/services/scheduler_service.rs
+  s_7295de5a5caaa6::t_77fa214d0900e7 851-894,1903-1919,7696-7737
+backend/src/services/storage_gc_service.rs
+  s_7295de5a5caaa6::t_ddb43a03076e49 458-460,464-542,1797,1806-1807,1822,1854,1861,1884-1886,1892,1898,2028-2033,2059-2061,2108-2140,2144-2151,2164-2190,5051,5235-5239,5247,5291-5294,14478-14484,14488-14623,14662-14756
+backend/tests/finding_acknowledgement_tests.rs
+  s_7295de5a5caaa6::t_0a350b8a0add8d 587-704
+backend/tests/staging_promotion_e2e_tests.rs
+  s_7295de5a5caaa6::t_6c7a3f2302afc4 1047-1050,1054-1065,1069
+changes/unreleased/6968-gc-delete-lease.md
+  s_7295de5a5caaa6::t_a55984f66dae04 1-5
+changes/unreleased/6968-gc-retention-locked-rows.md
+  s_7295de5a5caaa6::t_b753d871449083 1-5
+changes/unreleased/6968-repo-delete-late-rows.md
+  s_7295de5a5caaa6::t_f300a80893048d 1-5
+changes/unreleased/6976-restore-keeps-changed-objects.md
+  s_7295de5a5caaa6::t_23a9c640f42f1a 1-9
+changes/unreleased/7136-scan-pull-during-hold.md
+  s_7295de5a5caaa6::t_ddd286d06d9ab1 1-6
+changes/unreleased/7232-age-policy-nuget-terraform-listings.md
+  s_7295de5a5caaa6::t_6a0ed9acca6d26 1-10
+changes/unreleased/7233-scan-result-growth.md
+  s_7295de5a5caaa6::t_57ed375a0ba80a 1-9
+changes/unreleased/7279-conan-search-user-channel.md
+  s_7295de5a5caaa6::t_a42d957793f08d 1-5
+changes/unreleased/7356-wasmtime-rustsec.md
+  s_7295de5a5caaa6::t_de548261919358 1-9
+changes/unreleased/7363-os-package-grading.md
+  s_7295de5a5caaa6::t_10baa9e1800e4f 1-9
+changes/unreleased/7364-rest-credential-scope.md
+  s_7295de5a5caaa6::t_babdbfb9f26bc9 1-9
+changes/unreleased/7365-group-admin-restricted-credentials.md
+  s_7295de5a5caaa6::t_2c4387825444c8 1-9
+changes/unreleased/7381-buildctl-grype-xnet-0-64-0.md
+  s_7295de5a5caaa6::t_81bd5fd207a9bb 1-9
+changes/unreleased/7381-scanner-adapter-trivy-xnet-0-64-0.md
+  s_7295de5a5caaa6::t_cec2fd29207e9f 1-9
+docker/Dockerfile.backend
+  s_7295de5a5caaa6::t_75a3ed149e558a 523-527,588-651,675-676,682-690,702,810-825,828-829,901
+docker/Dockerfile.backend.alpine
+  s_7295de5a5caaa6::t_aa146f2983510e 123-128,136-137,166-196,209-211,217-225,237
+docker/Dockerfile.scanner-adapter
+  s_7295de5a5caaa6::t_2d2dc1d8883785 311-324,332-333
+docker/scanner-adapter/VERSION
+  s_7295de5a5caaa6::t_276403b2fcf5ce 1
+docs/operations/backup-and-restore.md
+  s_7295de5a5caaa6::t_d8306ab0d4bd14 109-110,118-131
+docs/operations/repository-delete.md
+  s_7295de5a5caaa6::t_d5c9b03b821e7e 87-92
+docs/operations/scan-result-retention.md
+  s_7295de5a5caaa6::t_c11781c38e3d18 1-44
+docs/operations/storage-gc.md
+  s_7295de5a5caaa6::t_e521e074b9b4e6 80-86,161
+docs/security/scan-on-proxy.md
+  s_7295de5a5caaa6::t_cd556aaed1108b 893-1052
+formal/ArtifactKeeper/Approval/ConsumeOnce.lean
+  s_7295de5a5caaa6::t_0bf7287b512e7b 33-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fe786663bc86649c1876a43a836b51daf983c866",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
