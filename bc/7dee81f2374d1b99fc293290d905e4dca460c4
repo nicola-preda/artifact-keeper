@@ -1,0 +1,24 @@
+changes/unreleased/6593-virtual-anon-challenge.md
+  s_7295de5a5caaa6::t_c27efc8d22e633 4-7,9
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_f83c00c1a653f2 4907-4911,7563-7567,7675-7676,7683-7687
+docs/repository-visibility.md
+  s_7295de5a5caaa6::t_0f08c4f3ed2e51 264-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bc7dee81f2374d1b99fc293290d905e4dca460c4",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
