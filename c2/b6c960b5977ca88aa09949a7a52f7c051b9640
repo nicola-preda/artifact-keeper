@@ -1,0 +1,35 @@
+backend/src/api/handlers/npm.rs
+  h_4d0bfcca3c57b7 6647-6650,6653,6677-6679,6681-6686,6690-6722,6727-6733,6740,6756-6760,6763,6772-6773,6775-6777,6782,6789-6794,6803,6809,6811-6814,6820-6821,6827,6834,6836-6841,7312-7320,25976-25980,25985-25990,25995,26285-26335,26378-26391
+changes/unreleased/6365-npm-deprecate.md
+  h_4d0bfcca3c57b7 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c2b6c960b5977ca88aa09949a7a52f7c051b9640",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 290,
+        "output_tokens": 52490,
+        "cache_creation_input_tokens": 3270957,
+        "cache_read_input_tokens": 18332278
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 290,
+          "output_tokens": 52490,
+          "cache_creation_input_tokens": 3270957,
+          "cache_read_input_tokens": 18332278
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
