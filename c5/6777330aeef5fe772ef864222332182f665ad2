@@ -1,0 +1,48 @@
+RELEASING.md
+  s_7295de5a5caaa6::t_29a672ffdeae74 696-706
+changes/unreleased/6351-backend-image-without-grype.md
+  s_7295de5a5caaa6::t_4d4883d08b87e1 9,11
+docker-compose.yml
+  s_7295de5a5caaa6::t_8e2c82141111a9 20-21,198,211
+scripts/ci/check-compose-version-pins.sh
+  s_7295de5a5caaa6::t_ba83b4065b6e35 13,35
+scripts/ci/check-installer-quickstart.sh
+  s_7295de5a5caaa6::t_b001eec931e3ed 16,36-38,83-91
+scripts/install.sh
+  s_7295de5a5caaa6::t_136802e3f5a39d 22-23,56-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c56777330aeef5fe772ef864222332182f665ad2",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 242,
+        "output_tokens": 62047,
+        "cache_creation_input_tokens": 221732,
+        "cache_read_input_tokens": 14426969
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 242,
+          "output_tokens": 62047,
+          "cache_creation_input_tokens": 221732,
+          "cache_read_input_tokens": 14426969
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
