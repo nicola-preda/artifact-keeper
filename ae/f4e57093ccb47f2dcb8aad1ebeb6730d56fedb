@@ -1,0 +1,38 @@
+backend/src/api/handlers/composer.rs
+  s_7295de5a5caaa6::t_917d16bee1a541 842-843,887,894,2061,6159-6162,6602-6638
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "aef4e57093ccb47f2dcb8aad1ebeb6730d56fedb",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 224,
+        "output_tokens": 68373,
+        "cache_creation_input_tokens": 169631,
+        "cache_read_input_tokens": 16061412
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 224,
+          "output_tokens": 68373,
+          "cache_creation_input_tokens": 169631,
+          "cache_read_input_tokens": 16061412
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
