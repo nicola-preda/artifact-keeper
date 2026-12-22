@@ -1,0 +1,33 @@
+backend/src/api/handlers/pypi.rs
+  h_4d0bfcca3c57b7 20403-20405,20425-20428,20430
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d13da42f4a097fce1d0fcb10469ca11e4a922d66",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 524,
+        "output_tokens": 148726,
+        "cache_creation_input_tokens": 1747975,
+        "cache_read_input_tokens": 33635754
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 524,
+          "output_tokens": 148726,
+          "cache_creation_input_tokens": 1747975,
+          "cache_read_input_tokens": 33635754
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
