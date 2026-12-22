@@ -1,0 +1,31 @@
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_dca7ed976a496a 323-346,944-947,1011,1013-1014,1020,1143,1155,1355,1371,3387-3395,3405,3620-3623,4601-4602,4604,8126-8144,9688-9690,9693,9707-9709,9711-9741,9763-9827,9983-9991,10001-10105
+backend/src/api/handlers/test_db_helpers.rs
+  s_7295de5a5caaa6::t_f9ce841c84d15d 2055-2064,2071,2082
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_6cfb00e17e96d7 87-95,6031,8931-8938
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6d8126f980cf0db21dff99333a4e4eb13bc6e7f8",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "tool_uses": {
+        "bash": 13
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
