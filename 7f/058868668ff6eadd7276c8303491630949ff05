@@ -1,0 +1,35 @@
+backend/src/services/npm_packument_cache.rs
+  h_4d0bfcca3c57b7 802-810,812-813,1494-1520
+changes/unreleased/6806-tls-p384-first-and-pq-required.md
+  h_4d0bfcca3c57b7 4,7,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7f058868668ff6eadd7276c8303491630949ff05",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 2,
+        "output_tokens": 19,
+        "cache_creation_input_tokens": 626,
+        "cache_read_input_tokens": 249187
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 2,
+          "output_tokens": 19,
+          "cache_creation_input_tokens": 626,
+          "cache_read_input_tokens": 249187
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
