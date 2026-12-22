@@ -1,0 +1,37 @@
+backend/src/api/handlers/pypi.rs
+  h_4d0bfcca3c57b7 1277-1289,1342-1351,1353-1355,1384,1402-1415,1422,1451,1474-1476
+backend/src/api/handlers/pypi/remote_union.rs
+  h_4d0bfcca3c57b7 26-37,39-40,160-161,195-204,269-274,282-306,314-315,319-326,331-341,347,351-353,358-411,427,447,450,483,486-487,497-506,514-516,526,546-551,696-766,789,804-812,832-836,856-862,985-989,1002-1020,1040-1046,1380-1606
+changes/unreleased/6748-pypi-virtual-remote-union.md
+  h_4d0bfcca3c57b7 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "02547c22864254805005591432d61c00de60f71d",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 84,
+        "output_tokens": 11976,
+        "cache_creation_input_tokens": 1035231,
+        "cache_read_input_tokens": 5777756
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 84,
+          "output_tokens": 11976,
+          "cache_creation_input_tokens": 1035231,
+          "cache_read_input_tokens": 5777756
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
