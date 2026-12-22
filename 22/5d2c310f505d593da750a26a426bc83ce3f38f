@@ -13,6 +13,15 @@ docs/operations/tls-crypto-provider.md
       "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 102,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 48,
+    "git_diff_added_lines": 102,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
