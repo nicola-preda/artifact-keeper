@@ -1,0 +1,22 @@
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_3208a9cdda68d6 9112-9115,9117-9118,9123-9131,9134,9137,9139,9143,9145,9149-9159,9161,9168-9174,9180,9184
+backend/src/api/handlers/conan.rs
+  s_7295de5a5caaa6::t_191d9d811326b4 11592,11595,11614-11615,11621-11632
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "687492a58b8caa5fb55c7142c1dad3c7663a0e64",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
