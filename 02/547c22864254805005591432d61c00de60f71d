@@ -15,6 +15,15 @@ changes/unreleased/6748-pypi-virtual-remote-union.md
       "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 560,
+    "unknown_additions": 0,
+    "ai_additions": 0,
+    "ai_accepted": 0,
+    "git_diff_deleted_lines": 69,
+    "git_diff_added_lines": 560,
+    "tool_model_breakdown": {}
+  },
   "token_usage": {
     "carried": {
       "total": {
