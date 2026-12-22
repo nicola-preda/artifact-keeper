@@ -1,0 +1,35 @@
+backend/src/tls_provider.rs
+  h_4d0bfcca3c57b7 54,260-261,263-267,269-282,284-285,288-289,294,308-309,331-332,388,393-403,406-414,714-715,720-747,788,793-809
+docs/operations/tls-crypto-provider.md
+  h_4d0bfcca3c57b7 14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "225d2c310f505d593da750a26a426bc83ce3f38f",
+  "prompts": {},
+  "humans": {
+    "h_4d0bfcca3c57b7": {
+      "author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 294,
+        "output_tokens": 37142,
+        "cache_creation_input_tokens": 3515949,
+        "cache_read_input_tokens": 19807299
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 294,
+          "output_tokens": 37142,
+          "cache_creation_input_tokens": 3515949,
+          "cache_read_input_tokens": 19807299
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
