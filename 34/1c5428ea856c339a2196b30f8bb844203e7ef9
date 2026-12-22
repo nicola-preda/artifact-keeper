@@ -18,5 +18,19 @@ changes/unreleased/7237-age-policy-more-listings.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 83,
+    "ai_accepted": 83,
+    "git_diff_deleted_lines": 21,
+    "git_diff_added_lines": 83,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 83,
+        "ai_accepted": 83
+      }
+    }
+  },
   "proton_build": "1.7.6-proton.8"
 }
