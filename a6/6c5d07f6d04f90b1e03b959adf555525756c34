@@ -1,0 +1,69 @@
+backend/src/services/proxy_hydration.rs
+  s_7295de5a5caaa6::t_6f1772b47de3e9 1,35-57,65,81,94,103-112,128-129,132,136-143,258,379,461,526,550,566,575-577,581,589,594,601-606,612,618-623,1265-1273,1276,1278,1284,1288,1292-1307,1328-1335,1340,1422,1774,2519-2636
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_c07bcc5d5a7bf9 29053-29157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a66c5d07f6d04f90b1e03b959adf555525756c34",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 64,
+        "output_tokens": 16157,
+        "cache_creation_input_tokens": 103409,
+        "cache_read_input_tokens": 4502445
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 64,
+          "output_tokens": 16157,
+          "cache_creation_input_tokens": 103409,
+          "cache_read_input_tokens": 4502445
+        }
+      },
+      "tool_uses": {
+        "agent": 5,
+        "bash": 23,
+        "write": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 604,
+        "output_tokens": 188674,
+        "cache_creation_input_tokens": 907943,
+        "cache_read_input_tokens": 36984536
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 604,
+          "output_tokens": 188674,
+          "cache_creation_input_tokens": 907943,
+          "cache_read_input_tokens": 36984536
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 64,
+        "output_tokens": 16157,
+        "cache_creation_input_tokens": 103409,
+        "cache_read_input_tokens": 4502445
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
