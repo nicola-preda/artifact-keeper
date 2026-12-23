@@ -1,0 +1,22 @@
+backend/src/main.rs
+  s_7295de5a5caaa6::t_456bedb2156450 4790,4837-4868
+backend/src/services/oidc_env_bootstrap.rs
+  s_7295de5a5caaa6::t_d41e69ae3ae59a 75-78,84-87,989-992
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "be3be4ef03dacbb14198ec031dd6005fb50901f0",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
