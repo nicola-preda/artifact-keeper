@@ -1,0 +1,62 @@
+backend/src/api/handlers/promotion.rs
+  s_7295de5a5caaa6::t_e71e70120926bf 313,367-372,8079-8216
+changes/unreleased/7411-quality-gate-flags-and-issue-counts.md
+  s_7295de5a5caaa6::t_9747990f8773d8 1-10
+backend/src/api/handlers/quality_gates.rs
+  s_7295de5a5caaa6::t_500d67fb48406e 2761-2937
+backend/src/services/quality_check_service.rs
+  s_7295de5a5caaa6::t_edb32ab1c1d957 457-460,462-475,480,483-484,487,494-499,711-733,752-753,755-759,840-867,872,878,1334,1339,1345,1348,1351,1356,1361,1365,1368,1371
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "49a8665c2390aa01c73e44554aa8f70296800fb0",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 430,
+    "ai_accepted": 430,
+    "git_diff_deleted_lines": 62,
+    "git_diff_added_lines": 430,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 430,
+        "ai_accepted": 430
+      }
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 252,
+        "output_tokens": 74697,
+        "cache_creation_input_tokens": 196995,
+        "cache_read_input_tokens": 25774913
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 252,
+          "output_tokens": 74697,
+          "cache_creation_input_tokens": 196995,
+          "cache_read_input_tokens": 25774913
+        }
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 10,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
