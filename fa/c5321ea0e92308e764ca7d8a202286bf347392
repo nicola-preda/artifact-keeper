@@ -1,0 +1,347 @@
+.env.example
+  s_7295de5a5caaa6::t_a8c90147ed1030 913-924,1706-1717,1766-1775
+.github/workflows/ci.yml
+  s_7295de5a5caaa6::t_846ef95ec25bfe 674-681,686,1287,1693,2217
+.github/workflows/formal.yml
+  s_7295de5a5caaa6::t_cb77e69a2cc0b6 4-6,15,21,99-146
+.sqlx/query-424fc03c2b67a5098ca508bdabf27c7afd9c2e76377cdb6ded6c89b045e3368a.json
+  s_7295de5a5caaa6::t_6a3bae2eee2091 3,14
+.sqlx/query-43f26d3efffd4869f7cb7fb2bddd8822752d8e1f60011404a3ffd10eb29f6165.json
+  s_7295de5a5caaa6::t_ff8800d272e6c2 3,232
+.sqlx/query-81a1b846d2d0567b81e23b8f41b5fda9f3289fa807a3fa30fbdc3679dd616cf2.json
+  s_7295de5a5caaa6::t_f0346c1f4dfb68 3,15
+.sqlx/query-90637137e2dd61535fd80c58a06eed35420a255089182ad5d89ecac58fe9ebfc.json
+  s_7295de5a5caaa6::t_99b41bfd0be7f5 3,19-29,47,51
+Cargo.lock
+  s_7295de5a5caaa6::t_2f2284775f4b3a 3298,3300,4347,4349,4970,5582
+Cargo.toml
+  s_7295de5a5caaa6::t_671d9d78320494 222
+backend/migrations/487_artifacts_quarantine_checksum.sql
+  s_7295de5a5caaa6::t_3a740329b2aeab 1-80
+backend/migrations/488_api_token_parent.sql
+  s_7295de5a5caaa6::t_457628bd79cde1 1-37
+backend/migrations/489_promotion_approvals_checksum.sql
+  s_7295de5a5caaa6::t_782197bbf3c1c9 1-53
+backend/migrations/490_users_totp_failed_attempts.sql
+  s_7295de5a5caaa6::t_e0c82053efa054 1-43
+backend/migrations/491_saml_consumed_assertions.sql
+  s_7295de5a5caaa6::t_29b013c491de5e 1-20
+backend/schemas/audit-event.v1.schema.json
+  s_7295de5a5caaa6::t_b120f96de2d26e 277-281
+backend/src/api/extractors.rs
+  s_7295de5a5caaa6::t_0349f353d38c90 78-81,83-85,694-719
+backend/src/api/handlers/admin_config.rs
+  s_7295de5a5caaa6::t_1aa6cdfe09d5dd 14,37-43,46-49
+backend/src/api/handlers/agent_plugins.rs
+  s_7295de5a5caaa6::t_ff800e925dc0ea 1006-1008
+backend/src/api/handlers/alpine.rs
+  s_7295de5a5caaa6::t_afd7a58312cc13 2171-2173
+backend/src/api/handlers/approval.rs
+  s_7295de5a5caaa6::t_86d070b7eff34e 92-97,115-122,159,195,245-248,259-262,265,270-271,290-295,312-313,320-324,330,341,353,361-375,380-382,384-393,402,405,412-416,428,430-437,441-450,452,454-456,462-464,471,473-478,480-481,485-487,491-557,596,736-741,747-749,752-754,761,768,825,827,839,847,871,1064,1068-1069,1162-1182,1320-1337,1383-1384,1407-1410,1426,1433,1440,1582,2024,2058,2062,2071,2080,2085-2200,2338,2364,2438,2469,3684,3740,3805,3895,3910,3999,4051,4100-4593,4646,4784,4921,5007,5083,5128,5183,5245,5275,5334-5335,5351-5356,5364,5389,5416,5426,5453,5455-5456,5466,5491,5493-5494,5504,5515-5574,5595
+backend/src/api/handlers/auth.rs
+  s_7295de5a5caaa6::t_024c96d9c86fce 26-27,453-456,725,759-762,770,1031-1034,1036,3245,3556-3566,3574,3577-3581,3628-3633,4435-4978
+backend/src/api/handlers/builds.rs
+  s_7295de5a5caaa6::t_fcf20674f697f1 4,354-360,371-375
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_4c554df2929227 1798,1804-1861,1932-1949,1951-2044,10894-11262
+backend/src/api/handlers/chef.rs
+  s_7295de5a5caaa6::t_6e9ca5350f4928 580-582
+backend/src/api/handlers/ci_auth.rs
+  s_7295de5a5caaa6::t_274f119b57adb2 2811-2948
+backend/src/api/handlers/cocoapods.rs
+  s_7295de5a5caaa6::t_751d13a20bc194 739-741
+backend/src/api/handlers/composer.rs
+  s_7295de5a5caaa6::t_4c3aabad197824 2375-2377
+backend/src/api/handlers/conan.rs
+  s_7295de5a5caaa6::t_3c3f092d59bc7d 27,39-42,382-383,394-399,403-415,437,442,446-447,463-471,2984-2991,5592,5796-5798,5803-5805,10798,10803,10820-10821,10851-10852,10873-11582
+backend/src/api/handlers/conda.rs
+  s_7295de5a5caaa6::t_200da2d1718f64 1108-1117,28906-28973
+backend/src/api/handlers/credential_scope_tests.rs
+  s_7295de5a5caaa6::t_e07b18883fc41d 53,57,567
+backend/src/api/handlers/device.rs
+  s_7295de5a5caaa6::t_0a594b5003a133 1005-1009,1054-1056,1058-1061,1584
+backend/src/api/handlers/gitlfs.rs
+  s_7295de5a5caaa6::t_b791075cdf06a2 696-703
+backend/src/api/handlers/goproxy.rs
+  s_7295de5a5caaa6::t_55f3f20495afd4 2462-2464,2644-2646
+backend/src/api/handlers/helm.rs
+  s_7295de5a5caaa6::t_64a19b6022ded5 1249-1255,1261
+backend/src/api/handlers/incus.rs
+  s_7295de5a5caaa6::t_3e9fbe2611c967 56-59,596-609,744-817,824-826,841-855,861,873-876,881,885,889-900,905-907,910-911,914,924,926-927,929-950,1019-1042,1044-1045,1047,1051,1054-1056,1059-1085,1087-1101,1124,1356,1358-1362,1389,1779-1783,2310-2332,2499-2504,2518-2552,2576-2580,3054-3123,3139-3160,3879,3881-3883,4565,4613-4616,4622,4792,4800-4803,4991,5028,5586,5970,6002,6008,6078,6205,7797-8565
+backend/src/api/handlers/jetbrains.rs
+  s_7295de5a5caaa6::t_7c0e7f7466fdae 502-504
+backend/src/api/handlers/maven.rs
+  s_7295de5a5caaa6::t_7be41c8e186df6 5407-5408,5954,5962-5964,5979,6025-6033,6479-6486,6494-6496,6510,8674-8752,9106-9160
+backend/src/api/handlers/mcp_write.rs
+  s_7295de5a5caaa6::t_d8aa1d3f13bc46 920-925,927,962-970,1652,1655,1678-1681,2271-2322
+backend/src/api/handlers/migration.rs
+  s_7295de5a5caaa6::t_a23087d0cf7c6e 10,79-86,105-110
+backend/src/api/handlers/npm.rs
+  s_7295de5a5caaa6::t_2cf6be47ea78dd 6726-6728,6916-6923,7583-7610,7653,7673,7705,23642-23651,23862,23870-23887,23889,23956-23957,23962,24008,24034,24046,24076,24080,24087,24100,25789-25982
+backend/src/api/handlers/nuget.rs
+  s_7295de5a5caaa6::t_74a336c54f6810 6088,6091
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_4ff6211c775e7f 510-516,520-521,523,594-606,611-618,625-641,955-959,1137-1141,5734-5739,5741-5742,5744-5746,5754,6748,6751-6753,6758,6978,7019-7028,7061-7064,7069,7262-7263,7268,7279-7286,7332-7359,7430-7435,7465-7471,14792-14795,14812,18354,18357,18405,18408,20572,20575,44795,44798
+backend/src/api/handlers/pacman.rs
+  s_7295de5a5caaa6::t_dab7d97927346f 706-713
+backend/src/api/handlers/profile.rs
+  s_7295de5a5caaa6::t_c75561003dcb8b 15,54,90-93,100,141-144,146
+backend/src/api/handlers/projects.rs
+  s_7295de5a5caaa6::t_6cc3dded0b778e 2685
+backend/src/api/handlers/promotion.rs
+  s_7295de5a5caaa6::t_4e81ae87bede6b 901-903,925,966-967,983,989,1028-1032,1045-1047,1051-1097,1173-1401,1700-1702,1732,1745-1746,1762,2221,2246-2283,2325-2326,2354,2768,2806-2862,2913-2914,2945,3775-3806,3864,3900,3919,6891-6927,6929,6933-6936,6939-6945,6948-6949,6951-6953,6955-6956,6958-7177,9027,10409-11533
+backend/src/api/handlers/protobuf.rs
+  s_7295de5a5caaa6::t_804ba5566a155b 1328-1334,1340-1342,1353,2125,2127,2131-2140
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_42404134fc7001 11002-11011,11026-11029,24876,25092-25139
+backend/src/api/handlers/pub_registry.rs
+  s_7295de5a5caaa6::t_01a509db990ff0 836-838
+backend/src/api/handlers/publish_lock.rs
+  s_7295de5a5caaa6::t_d6351af7ea08cb 19-42,73-74,78-79,84,88,96,101-114,130-150,163-171
+backend/src/api/handlers/quarantine.rs
+  s_7295de5a5caaa6::t_8f5359298c02c6 73-88,117-120,122-125,155,286-289,448-449,1551-2130
+backend/src/api/handlers/remote_instances.rs
+  s_7295de5a5caaa6::t_b20c025a3ff384 167-169,183-225,240-241,269-270,299-300,584-585,621-622,660-661,699-700,737-738,1280-1326,1517-2015
+backend/src/api/handlers/repo_tokens.rs
+  s_7295de5a5caaa6::t_9aea6ad77173c3 23,392,445-448,455,656-662,1113-1150,1329-1334,1353,1366-1371,1445-1446,1450-1455,1543,1546-1564,1566-1571
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_1148ad29385350 12684-12749,13283-13300,13302-13309,13321,13563-13565,15439-15443
+backend/src/api/handlers/rpm.rs
+  s_7295de5a5caaa6::t_213ce9cecee352 3646-3649
+backend/src/api/handlers/sbt.rs
+  s_7295de5a5caaa6::t_5edf7f2e3b26e5 643-645
+backend/src/api/handlers/security.rs
+  s_7295de5a5caaa6::t_f7fd2dad70b540 90-98,2085-2088
+backend/src/api/handlers/service_accounts.rs
+  s_7295de5a5caaa6::t_d4b4082f7261e8 20,671,708-711,719,944-950,1278
+backend/src/api/handlers/sso.rs
+  s_7295de5a5caaa6::t_f48d01491e96da 48-53,65-70,312,1540-1545,7638-8112
+backend/src/api/handlers/swift.rs
+  s_7295de5a5caaa6::t_ae7f62cd279cd2 1433-1440
+backend/src/api/handlers/terraform.rs
+  s_7295de5a5caaa6::t_44096dca803900 1759-1761,2530-2532
+backend/src/api/handlers/test_db_helpers.rs
+  s_7295de5a5caaa6::t_417075ba83b802 907,3907-3967
+backend/src/api/handlers/totp.rs
+  s_7295de5a5caaa6::t_0e71b738f6dc59 19,26,29-33,39-40,48-77,128-132,158-159,166-168,176-232,235-236,243,250-253,305-306,313-315,323-325,347-354,365-368,377-378,385,387,403-406,416-417,424,427,574-608,614,653-659,696-698,780,888,1006-1007,1017,1025,1028,1067-1075,1080,1095-1105,1114-1123,1128-1136,1139-1141,1655-1657,1672,1753,1827,1836,1840,1923,2251-2259,2277-2284,2291,2326,2333,2705,2710,2736-4617
+backend/src/api/handlers/upload.rs
+  s_7295de5a5caaa6::t_b198305aec3b4c 1421,1426-1428,1445,1516-1531,5663-5721
+backend/src/api/handlers/upload_body.rs
+  s_7295de5a5caaa6::t_01dd760e14e27d 507-690,699,740,798,1075-1316
+backend/src/api/handlers/users.rs
+  s_7295de5a5caaa6::t_9812e9a8370d08 21-22,1232,1238,1248,1261-1267,1287-1290,1292-1298,1369-1375,1972,1976
+backend/src/api/handlers/vscode.rs
+  s_7295de5a5caaa6::t_d3e2e8754c60ce 4494-4496
+backend/src/api/handlers/wasm_proxy.rs
+  s_7295de5a5caaa6::t_95a0f03aeda587 8,133,135,188-221,243,263,279,592,727,755,781,882-1564
+backend/src/api/middleware/auth.rs
+  s_7295de5a5caaa6::t_e201cd928269d5 37,152-204,215-268,697-702,1334-1376,1456-1596,1622-1625,1642-1645,1698-1699,1781-1783,1903-1913,1918-1921,1923,1938-1939,2028-2044,2046-2047,2052,2058,2074-2092,2101-2102,2128-2133,2142-2196,2199,2206-2207,2214-2224,2256-2259,2270,2273,2296-2297,2301-2303,2310-2311,2318-2322,2327-2328,2352-2353,2364-2365,2387-2388,2400-2416,2458,2466-2467,2470-2474,2500-2501,2516-2523,2537,2636-2648,2760-2764,2775,2794,2807-2816,2818-2824,3083-3084,3132-3150,4048,4648-4650,4713-4716,5587,5590,5692-5695,5697,5722,5730-5733,5748-5751,5769,5772,5823,5826,6193,6196,9372,9375,10936,10939,12589,12592,16436-16439,16442,16587-16608,16611-16621,16624-16669,16672-17836,17888-18125
+backend/src/api/middleware/guest_access.rs
+  s_7295de5a5caaa6::t_c7a8f2b8092fe5 425-440
+backend/src/api/routes.rs
+  s_7295de5a5caaa6::t_146400868f5479 272-281,297,387-397,907-968,1070,1081-1083,1086-1091,1180-1199,1274-1285,1307-1308,1326-1327,1357-1360,1368-1373,1380-1385,1399,1411-1446,1508-1513,1520-1525,1529-1544,1609-1616,1791-1793,1796-1804,3808-4486
+backend/src/config.rs
+  s_7295de5a5caaa6::t_e0128c3497303f 1749-1757,1899-1902,1906,2299,2479,2932-2935
+backend/src/error.rs
+  s_7295de5a5caaa6::t_355ce170f8bf00 201-206,479,631
+backend/src/formats/maven_version.rs
+  s_7295de5a5caaa6::t_022094607023ac 284-288,290-323,690-777,780-781,847-894
+backend/src/grpc/auth_interceptor.rs
+  s_7295de5a5caaa6::t_bd43bafc9d96ff 161,195-204,264,267,694-906
+backend/src/services/artifact_service.rs
+  s_7295de5a5caaa6::t_b061624aa73227 541-553,564,1969-1987,2072-2080,8602-9218
+backend/src/services/audit_export.rs
+  s_7295de5a5caaa6::t_15cd155f8289e9 649-653,730,734-740
+backend/src/services/audit_schema.rs
+  s_7295de5a5caaa6::t_df8e845aeed0d2 422-423
+backend/src/services/audit_service.rs
+  s_7295de5a5caaa6::t_eed967cfaab18f 1435-1459
+backend/src/services/auth_config_service.rs
+  s_7295de5a5caaa6::t_12673a21fded5c 2199-2234
+backend/src/services/auth_service.rs
+  s_7295de5a5caaa6::t_d80b0afe4df902 183-237,310-312,315-325,348-359,369-380,458-468,470-473,479-649,743,889-892,894-896,1369-1371,1376,1387,1389,1399-1405,2096-2143,2156-2159,2168,2325-2434,2780-2786,2803-2810,2820-2826,2843-2849,2868-2888,2898-2899,2924-2925,2932,2947,2953-2960,2975,2985-2986,2994-2996,3007-3008,3024-3025,3043,3046,3075-3084,3093-3095,3104-3105,3146,3149,3207,3210,3306-3307,3318-3322,3327-3328,3330-3335,3415-3424,3450,3452-3454,3532,3633,3742,3744,3746-3747,3849,3872-3877,3894,4507,4524-4528,4537-4543,4556-4558,4565,4567,4581,4662-4667,4669-4674,4676-4685,4689-4696,4699-4703,4707,4713-4798,4800-4824,4829,4834-4859,4866-4870,4872,4941-4948,5548,5551,5591,5594,6100,6715,6838,6851,6867,7312-7370,7396,7399,7415,7418,7590,7593,7626,7629,7663,7666,7700,7703,7731,7734,7764,7767,8398,8530,8570,8816,8819,9120,9123,9413,9514,9617,9620,9657-9678,10922,10925,11105,11110-11117,11125,12875-12876,12920-13692,13725-13731,13757-13763,13779-13785,13798-13804,13812-13818,13836-13842
+backend/src/services/backup_service.rs
+  s_7295de5a5caaa6::t_214e7a20bf537c 439-456,2598-2599,3982-3985
+backend/src/services/backup_service/api_token_order_tests.rs
+  s_7295de5a5caaa6::t_2fc2100f440d73 1-216
+backend/src/services/cache_invalidation.rs
+  s_7295de5a5caaa6::t_5d1e894cb0ad69 252-254
+backend/src/services/finding_acknowledgements.rs
+  s_7295de5a5caaa6::t_5bbfd52a4e0e7c 1477-1480,1485
+backend/src/services/index_time.rs
+  s_7295de5a5caaa6::t_d4b734303c0dfb 149-155,173-176
+backend/src/services/ldap_basic_auth.rs
+  s_7295de5a5caaa6::t_8c7c6ba211e36e 2042-2045,2048,2976-3053
+backend/src/services/ldap_service.rs
+  s_7295de5a5caaa6::t_5dc2d93d33ec90 1496
+backend/src/services/migration_worker.rs
+  s_7295de5a5caaa6::t_587d6a00939528 2969-2970,2973-2975,2995,3009-3019,12352-12428
+backend/src/services/oidc_service.rs
+  s_7295de5a5caaa6::t_031df5ef51201a 1006,1201
+backend/src/services/plugin_registry.rs
+  s_7295de5a5caaa6::t_5d3849175d94c8 24-48,264-292,496,523,620-643,694,901,998-1030
+backend/src/services/quarantine_service.rs
+  s_7295de5a5caaa6::t_85576d1de1c9e7 545-553,604-611,622,631-632,660-743,775-791,802-807,812-813,822,824-826,846-847,856-877,879,882-883,889-891,895-896,898-902,904-949,953-954,961-990,992-1007,1017,1172,1187-1196,1204-1206,1209,1212-1233,1236-1260,1262-1273,1276-1310,1344,1420-1422,1503,1545,1593,1685-1691,1707-1708,1712-1714,1728-1729,2296-2338,3593-3599,3615-3621,3661-3667,4145-4151,4438-4590
+backend/src/services/quota/http.rs
+  s_7295de5a5caaa6::t_a7ccf2d9121baf 526-543,558,571,581-586,943-952,980-998
+backend/src/services/saml_service.rs
+  s_7295de5a5caaa6::t_aba5efb78eaac6 45-46,48-52,66-70,176-179,195-199,212-230,293-335,341-344,346-348,353-356,365-574,580-589,591-593,606,608,635,645,651-653,655,682-689,691,693-694,699-704,712,714-718,721-723,817-819,825,857-858,876-937,960,962-983,986,1003-1009,1047-1049,1051-1054,1068-1071,1085,1094,1139,1149,1154-1159,1249-1254,1262,1264,1271-1278,1281-1319,1375-1384,1390,1405-1412,1419-1423,1453-1455,1470-1471,1475,1479-1484,1488-1521,1524,1528-1535,1537-1677,2100-2147,2151,2787,2801,2805,2821,2825,2841,2849,2856,2872,2880,2888,2902,2910,2917,2933,2941,2948,2964,2972,2983,2997,3001,3028,3039-3051,3053-3060,3079,3113,3124,3147,3158,3178,3217,3237,3264,3321,3427,3442,3594,3626,3662,4191-4193,4595-4598,4602,4607,4613,4623-4644,4675,4682,4688-4689,4701-4702,4705-4707,4709,4712-4714,4717-4720,4722-4727,4729-4752,4755,4757-5000,5020-5025,5031,5036-5038,5049,5053-5055,5069-5829,5838,5850-5851,5862-5936,5945-5947,5963,6052,6486,6495,6502-6513,6520,6527,6555-6556,6618-6623,6679-7119
+backend/src/services/scheduler_service.rs
+  s_7295de5a5caaa6::t_f35e16faadc312 640-664,748-761,1862-1869
+backend/src/services/token_expiry_policy.rs
+  s_7295de5a5caaa6::t_124828b9cbb0c5 355-368,374-387
+backend/src/services/token_service.rs
+  s_7295de5a5caaa6::t_3c8d6edac125cd 9,16,401-402,404,406-420,422,581,604-713
+backend/src/services/wasm_bindings.rs
+  s_7295de5a5caaa6::t_87744a422b3bfb 123-124,126-130,280,298-299,302-303
+backend/src/services/wasm_plugin_service.rs
+  s_7295de5a5caaa6::t_b6e7bd4a763a95 3520-3579
+backend/src/services/wasm_plugin_service/git_transport.rs
+  s_7295de5a5caaa6::t_c7179e24d82413 48
+backend/src/services/wasm_runtime.rs
+  s_7295de5a5caaa6::t_3662b50327764f 1311-1516
+backend/tests/common/sso_support.rs
+  s_7295de5a5caaa6::t_acce51435a8e28 376-378,390-391,491
+backend/tests/composer_packages_index_tests.rs
+  s_7295de5a5caaa6::t_88303917aac6bb 155
+backend/tests/grpc_sbom_tests.rs
+  s_7295de5a5caaa6::t_e1a1f514cfe537 68,71
+backend/tests/incus_upload_tests.rs
+  s_7295de5a5caaa6::t_c112bface4c830 143,923-924,929,973-977,989,992,998-999
+backend/tests/security_regression_tests.rs
+  s_7295de5a5caaa6::t_9eb091fa8798ac 392,395
+backend/tests/sso_saml_acs_e2e_tests.rs
+  s_7295de5a5caaa6::t_6cd89c35c1b663 230-235,255,308-309,334,369,386-390,407,452,466,501,518,616,673,718,777,834,854,942,984,1034,1077,1120,1165,1205,1257,1343-1344,1364,1381,1423,1438,1452,1536,1584,1649,1695,1851,1961
+changes/unreleased/7429-maven-latest-row-order.md
+  s_7295de5a5caaa6::t_a863be2c52901b 1-9
+changes/unreleased/7440-git2-rustsec.md
+  s_7295de5a5caaa6::t_62cf047f8fa91e 1-9
+changes/unreleased/7452-approval-checksum-binding.md
+  s_7295de5a5caaa6::t_0a8f92ce102e71 1-10
+changes/unreleased/7452-child-token-expiry.md
+  s_7295de5a5caaa6::t_1e7ec60ac5906f 1-11
+changes/unreleased/7452-ci-oidc-token-mint.md
+  s_7295de5a5caaa6::t_db96b02097d85f 1-17
+changes/unreleased/7452-conan-exchange-expiry-cap.md
+  s_7295de5a5caaa6::t_5e6664b8a876b4 1-9
+changes/unreleased/7452-control-route-body-limit.md
+  s_7295de5a5caaa6::t_6da8fcb01aa8d0 1-9
+changes/unreleased/7452-duplicate-publish-keeps-bytes.md
+  s_7295de5a5caaa6::t_eb414a2d3589b1 1-9
+changes/unreleased/7452-exchange-refuses-tickets.md
+  s_7295de5a5caaa6::t_7de96ba06ab691 1-9
+changes/unreleased/7452-format-login-policy.md
+  s_7295de5a5caaa6::t_16c8e78baa537f 1-10
+changes/unreleased/7452-grpc-must-change-password.md
+  s_7295de5a5caaa6::t_431be47de4023c 1-9
+changes/unreleased/7452-incus-hold-replace.md
+  s_7295de5a5caaa6::t_858360bb9ce0ab 1-11
+changes/unreleased/7452-npm-unpublish-release-guard.md
+  s_7295de5a5caaa6::t_8f06166e683e8a 1-9
+changes/unreleased/7452-plugin-upload-body-bound.md
+  s_7295de5a5caaa6::t_ddb681a0540636 1-9
+changes/unreleased/7452-promote-target-overwrite.md
+  s_7295de5a5caaa6::t_aa85c622ec3c3d 1-9
+changes/unreleased/7452-relay-token-scope.md
+  s_7295de5a5caaa6::t_961daedab906ff 1-9
+changes/unreleased/7452-release-digest-binding.md
+  s_7295de5a5caaa6::t_96526b4eae6fbe 1-10
+changes/unreleased/7452-saml-assertion-replay.md
+  s_7295de5a5caaa6::t_cdba6e2209c473 1-9
+changes/unreleased/7452-saml-nested-response.md
+  s_7295de5a5caaa6::t_68e682c6af37fd 1-9
+changes/unreleased/7452-saml-require-signature.md
+  s_7295de5a5caaa6::t_48d29683b6c5c4 1-9
+changes/unreleased/7452-totp-guess-budget.md
+  s_7295de5a5caaa6::t_dfd12b6a020fc8 1-10
+changes/unreleased/7452-totp-setup-credential.md
+  s_7295de5a5caaa6::t_7c561435fb0d3f 1-9
+changes/unreleased/7452-upload-hold-reset.md
+  s_7295de5a5caaa6::t_473d03db297fc9 1-10
+formal/README.md
+  s_7295de5a5caaa6::t_e0cb05cf6231d3 16-19,29-30
+formal/kani/maven-order/.gitignore
+  s_7295de5a5caaa6::t_f20ec30964366d 1
+formal/kani/maven-order/Cargo.lock
+  s_7295de5a5caaa6::t_a24e3816350d5f 1-7
+formal/kani/maven-order/Cargo.toml
+  s_7295de5a5caaa6::t_1b81a0cdb02288 1-14
+formal/kani/maven-order/src/lib.rs
+  s_7295de5a5caaa6::t_98ad3b6fff40a1 1-81
+formal/rattle/.gitignore
+  s_7295de5a5caaa6::t_891b98e60f6c77 1-2
+formal/rattle/README.md
+  s_7295de5a5caaa6::t_6c002155c1265b 1-54
+formal/rattle/check.sh
+  s_7295de5a5caaa6::t_8d35d2621d594a 1-69
+formal/rattle/maven/antt-project.json
+  s_7295de5a5caaa6::t_484a70a5ba6d32 1
+formal/rattle/maven/src/Canonical.antt
+  s_7295de5a5caaa6::t_48457ed43ed06c 1-57
+formal/rattle/maven/src/Cycle.antt
+  s_7295de5a5caaa6::t_532e238b91e127 1-18
+formal/rattle/maven/src/Laws.antt
+  s_7295de5a5caaa6::t_3865ca46885d77 1-51
+formal/rattle/maven/src/Lib.antt
+  s_7295de5a5caaa6::t_f9adee44b5921c 1-6
+formal/rattle/maven/src/Numbers.antt
+  s_7295de5a5caaa6::t_ea35d2b7566fe2 1-52
+formal/rattle/maven/src/Order.antt
+  s_7295de5a5caaa6::t_234ffcc1be92d3 1-64
+formal/rattle/maven/src/Reference.antt
+  s_7295de5a5caaa6::t_35053436b54624 1-127
+scripts/ci/check-auth-event-audit.sh
+  s_7295de5a5caaa6::t_8d6209797bd66b 20-29,99-101,104-105,110-180
+scripts/ci/check-fail-open.py
+  s_7295de5a5caaa6::t_715e0ceb77f251 35-38,95-112,197-209,275
+scripts/ci/test-check-fail-open.sh
+  s_7295de5a5caaa6::t_b56d22b7471c77 62,180-201
+scripts/ci/test-ci-change-classification.sh
+  s_7295de5a5caaa6::t_ed52770910a117 107,669
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fac5321ea0e92308e764ca7d8a202286bf347392",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 44,
+        "output_tokens": 8764,
+        "cache_creation_input_tokens": 21094,
+        "cache_read_input_tokens": 3885410
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 44,
+          "output_tokens": 8764,
+          "cache_creation_input_tokens": 21094,
+          "cache_read_input_tokens": 3885410
+        }
+      },
+      "tool_uses": {
+        "bash": 17
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 44,
+        "output_tokens": 8764,
+        "cache_creation_input_tokens": 21094,
+        "cache_read_input_tokens": 3885410
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
