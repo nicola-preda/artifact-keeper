@@ -34,6 +34,20 @@ docs/security/maven-age-gate.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 388,
+    "ai_accepted": 388,
+    "git_diff_deleted_lines": 69,
+    "git_diff_added_lines": 388,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 388,
+        "ai_accepted": 388
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
