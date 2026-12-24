@@ -1,0 +1,83 @@
+backend/src/api/handlers/cargo.rs
+  s_7295de5a5caaa6::t_e88d391389c4db 1026
+backend/src/api/handlers/goproxy.rs
+  s_7295de5a5caaa6::t_43e9bdaeaf323a 1101,2942-2949
+backend/src/api/handlers/maven.rs
+  s_7295de5a5caaa6::t_70eb6ead1906a0 1742
+backend/src/api/handlers/npm.rs
+  s_7295de5a5caaa6::t_4485924faa1232 24877-25008
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_c068729ef34687 11662-11665,11668,11674-11682,11686,11691,11698,11706,12278-12279,12283-12297,12316-12317,12326,12330-12331,12336,12338-12345,31250,31252,31260-31297,31302-31309,32493
+backend/src/api/handlers/pypi.rs
+  s_7295de5a5caaa6::t_8eb5b9a1b7dc12 2422-2424,2438,3492,3535,3537-3538,3582,22891-22997
+backend/src/api/handlers/vscode.rs
+  s_7295de5a5caaa6::t_56214da18af120 2231,5331-5334
+backend/src/services/age_gate_service.rs
+  s_7295de5a5caaa6::t_5a50ae46c7875b 281,289,571-573,972,976,995,1011,1027,3478,3481,3534-3537
+changes/unreleased/7393-age-gate-451-status.md
+  s_7295de5a5caaa6::t_2c485c46bfe7e9 1-9
+docs/security/maven-age-gate.md
+  s_7295de5a5caaa6::t_6c154369282b69 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c9de14d651bce9adfb33dbfb7f47e28ae6d1fddf",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 18,
+        "output_tokens": 3327,
+        "cache_creation_input_tokens": 10064,
+        "cache_read_input_tokens": 717044
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 18,
+          "output_tokens": 3327,
+          "cache_creation_input_tokens": 10064,
+          "cache_read_input_tokens": 717044
+        }
+      },
+      "tool_uses": {
+        "agent": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 590,
+        "output_tokens": 127896,
+        "cache_creation_input_tokens": 989359,
+        "cache_read_input_tokens": 54560385
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 590,
+          "output_tokens": 127896,
+          "cache_creation_input_tokens": 989359,
+          "cache_read_input_tokens": 54560385
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 18,
+        "output_tokens": 3327,
+        "cache_creation_input_tokens": 10064,
+        "cache_read_input_tokens": 717044
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
