@@ -1,0 +1,84 @@
+changes/unreleased/NNNN-artifact-content-updated-at.md
+  s_7295de5a5caaa6::t_f328602b98315d 1-9
+backend/migrations/498_artifacts_content_updated_at.sql
+  s_7295de5a5caaa6::t_423062de8f7a1e 1-25
+.sqlx/query-0092c335320c3f9156354ba257629b2deb887f417f53437d0675a03193df80f3.json
+  s_7295de5a5caaa6::t_47f24405ded656 3,232
+backend/src/api/handlers/artifacts.rs
+  s_7295de5a5caaa6::t_797dde5b5b9f86 190,242,292,538,608-611
+backend/src/api/handlers/maven.rs
+  s_7295de5a5caaa6::t_b63cb2f0571882 5964-5966,6499,8418-8458
+backend/src/api/handlers/mcp_write.rs
+  s_7295de5a5caaa6::t_94aedd1aaa50c3 925,2324-2361
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_5bf8e547a431c1 5746,15282-15284,27656-27693
+backend/src/api/handlers/protobuf.rs
+  s_7295de5a5caaa6::t_e95b3673aecc85 1342
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_bf7f34b45f0f21 8485-8492,9110,9151,9689,9814,10022,10114-10133,10190,11948-11962,11978,12143,13563-13569,13601,19163,22563,22658,47655-47845
+backend/src/api/handlers/upload.rs
+  s_7295de5a5caaa6::t_eda954ae974962 1428,5723-5765
+backend/src/services/artifact_service.rs
+  s_7295de5a5caaa6::t_5519e3768c3091 25-39,2012-2013,8668-8686
+backend/src/services/migration_worker.rs
+  s_7295de5a5caaa6::t_b0012028c53297 2975
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d72c695d8d7f47e7613742e68dedf6e14b415fec",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 4,
+        "output_tokens": 733,
+        "cache_creation_input_tokens": 1305,
+        "cache_read_input_tokens": 692456
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 4,
+          "output_tokens": 733,
+          "cache_creation_input_tokens": 1305,
+          "cache_read_input_tokens": 692456
+        }
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 46,
+        "output_tokens": 11791,
+        "cache_creation_input_tokens": 34022,
+        "cache_read_input_tokens": 6716665
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 46,
+          "output_tokens": 11791,
+          "cache_creation_input_tokens": 34022,
+          "cache_read_input_tokens": 6716665
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 4,
+        "output_tokens": 733,
+        "cache_creation_input_tokens": 1305,
+        "cache_read_input_tokens": 692456
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
