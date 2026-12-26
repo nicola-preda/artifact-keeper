@@ -26,6 +26,20 @@ changes/unreleased/NNNN-oci-index-platform-count.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 600,
+    "ai_accepted": 600,
+    "git_diff_deleted_lines": 47,
+    "git_diff_added_lines": 600,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 600,
+        "ai_accepted": 600
+      }
+    }
+  },
   "token_usage": {
     "carried": {
       "total": {
@@ -43,6 +57,10 @@ changes/unreleased/NNNN-oci-index-platform-count.md
         }
       }
     }
+  },
+  "activity": {
+    "added_sloc": 28,
+    "checkpoints": 1
   },
   "proton_build": "1.7.6-proton.8"
 }
