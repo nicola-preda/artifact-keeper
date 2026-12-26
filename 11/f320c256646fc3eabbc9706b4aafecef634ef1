@@ -22,6 +22,20 @@ changes/unreleased/NNNN-personal-token-selector-preview.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 292,
+    "ai_accepted": 292,
+    "git_diff_deleted_lines": 0,
+    "git_diff_added_lines": 292,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 292,
+        "ai_accepted": 292
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -67,6 +81,11 @@ changes/unreleased/NNNN-personal-token-selector-preview.md
         "cache_read_input_tokens": 1692057
       }
     }
+  },
+  "activity": {
+    "added_sloc": 251,
+    "checkpoints": 3,
+    "span_seconds": 57
   },
   "proton_build": "1.7.6-proton.8"
 }
