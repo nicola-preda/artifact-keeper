@@ -1,0 +1,48 @@
+backend/src/services/metrics_service.rs
+  s_7295de5a5caaa6::t_080d8b43699075 720-757
+backend/src/main.rs
+  s_7295de5a5caaa6::t_6ae36e2e3b99c6 252
+docs/operations/ldap-reconcile.md
+  s_7295de5a5caaa6::t_676a15fd4fb445 1-38
+.env.example
+  s_7295de5a5caaa6::t_74db8938d2572f 1109-1113
+backend/src/services/ldap_sync_service.rs
+  s_7295de5a5caaa6::t_4fc31a682c6b6e 36-37,58-60,78-81,170-172,180-183,278-279,356,369-372,524-526,615,745,757-758,774,804,826-827,829-836,897-899,963-964,966-967,1237-1276,1442,1477-1518,1523-1564,1614-1646,1661-1663,1683,1685-1750,1752,1754-1830
+changes/unreleased/7505-ldap-reconcile-refusals.md
+  s_7295de5a5caaa6::t_682a76fe34308b 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7068ec9b00ebdb83cc1380a000902fb746654203",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 60,
+        "output_tokens": 13525,
+        "cache_creation_input_tokens": 43117,
+        "cache_read_input_tokens": 5907152
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 60,
+          "output_tokens": 13525,
+          "cache_creation_input_tokens": 43117,
+          "cache_read_input_tokens": 5907152
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
