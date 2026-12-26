@@ -1,0 +1,67 @@
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_236c0888001ba9 8639-8641,8643-8648,11309-11310,11312-11315,11322,11706-11760,11770,11773-11777,11801,22267,22362,22383,22398,22410,22565
+backend/src/services/oci_inspect.rs
+  s_7295de5a5caaa6::t_ee14beb3452758 225-236,242-246,248-249
+backend/src/services/oci_manifest_refs_backfill.rs
+  s_7295de5a5caaa6::t_00f9761ab82f31 233-323
+  s_7295de5a5caaa6::t_a432da23c3aa42 14-15
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_fb99b04a3ad786 3139-3140,3157-3227,3231-3235,3238-3249,3253,3255-3259,3696-3702,26551-26593,29445-29665
+changes/unreleased/NNNN-oci-index-platform-count.md
+  s_7295de5a5caaa6::t_ece01908536283 1-9
+backend/migrations/497_oci_manifest_refs_platform.sql
+  s_7295de5a5caaa6::t_299a09457e4907 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "40b856ec199449783ed07fbd9304f389d0efe898",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 602,
+    "ai_accepted": 602,
+    "git_diff_deleted_lines": 49,
+    "git_diff_added_lines": 602,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 602,
+        "ai_accepted": 602
+      }
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 200,
+        "output_tokens": 61253,
+        "cache_creation_input_tokens": 675094,
+        "cache_read_input_tokens": 23411325
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 200,
+          "output_tokens": 61253,
+          "cache_creation_input_tokens": 675094,
+          "cache_read_input_tokens": 23411325
+        }
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 28,
+    "checkpoints": 1
+  },
+  "proton_build": "1.7.6-proton.8"
+}
