@@ -884,6 +884,15 @@ fn render_version_list(versions: impl IntoIterator<Item = String>) -> String {
     versions.join("\n")
 }
 
+/// A Remote's `@v/list` in semver order, keeping the upstream's trailing newline.
+fn remote_version_list(upstream_body: &str, filtered: &str) -> String {
+    let mut out = render_version_list(parse_version_list(filtered));
+    if !out.is_empty() && upstream_body.ends_with('\n') {
+        out.push('\n');
+    }
+    out
+}
+
 /// Rebuild a goproxy `@v/list` document without the blocked versions,
 /// preserving the order of the surviving lines.
 fn filter_version_list(body: &str, blocked: &std::collections::HashSet<String>) -> String {
@@ -1273,9 +1282,7 @@ async fn list_versions(
             return Ok(Response::builder()
                 .status(StatusCode::OK)
                 .header(CONTENT_TYPE, "text/plain; charset=utf-8")
-                .body(Body::from(render_version_list(parse_version_list(
-                    &filtered,
-                ))))
+                .body(Body::from(remote_version_list(&upstream_body, &filtered)))
                 .unwrap());
         }
 
@@ -3019,22 +3026,25 @@ fn build_go_upstream_latest_path(module: &str) -> String {
 
 /// A module zip for `module@version`: a go.mod and one source file carrying
 /// `text`, so a different `text` gives different bytes.
-#[cfg(ak_test_shard = "handlers-1")]
 #[cfg(test)]
-fn test_module_zip(module: &str, version: &str, text: &str) -> Bytes {
-    let prefix = format!("{module}@{version}");
-    Bytes::from(
-        crate::services::archive_entry_paths::test_support::zip_with(&[
-            (
-                &format!("{prefix}/go.mod"),
-                format!("module {module}\n").as_bytes(),
-            ),
-            (
-                &format!("{prefix}/x.go"),
-                format!("package x // {text}\n").as_bytes(),
-            ),
-        ]),
-    )
+mod test_zip {
+    use super::*;
+
+    pub(super) fn test_module_zip(module: &str, version: &str, text: &str) -> Bytes {
+        let prefix = format!("{module}@{version}");
+        Bytes::from(
+            crate::services::archive_entry_paths::test_support::zip_with(&[
+                (
+                    &format!("{prefix}/go.mod"),
+                    format!("module {module}\n").as_bytes(),
+                ),
+                (
+                    &format!("{prefix}/x.go"),
+                    format!("package x // {text}\n").as_bytes(),
+                ),
+            ]),
+        )
+    }
 }
 
 #[cfg(ak_test_shard = "handlers-1")]
@@ -4607,7 +4617,11 @@ mod tests {
                     "PUT .zip",
                     tdh::put(
                         format!("/{}/example.com/outage5685/@v/v2.0.0.zip", fx.repo_key),
-                        super::test_module_zip("example.com/outage5685", "v2.0.0", "5685"),
+                        super::test_zip::test_module_zip(
+                            "example.com/outage5685",
+                            "v2.0.0",
+                            "5685",
+                        ),
                     ),
                 ),
                 (
@@ -5097,7 +5111,7 @@ mod virtual_collation_tests {
         .await;
         fx.teardown().await;
         assert_eq!(status, axum::http::StatusCode::OK);
-        assert_eq!(&body[..], b"v1.2.0\nv1.9.0\nv1.10.0");
+        assert_eq!(&body[..], b"v1.2.0\nv1.9.0\nv1.10.0\n");
     }
 
     /// Collation must not change a virtual that has one member: the document is
@@ -5311,7 +5325,7 @@ mod catalog_registration_tests {
     /// shared cloud namespace (on main the second answered 409).
     #[tokio::test]
     async fn same_module_uploads_to_two_cloud_repositories_5662() {
-        let zip = super::test_module_zip("example.com/shared", "v1.0.0", "5662");
+        let zip = super::test_zip::test_module_zip("example.com/shared", "v1.0.0", "5662");
         tdh::assert_cloud_publish_is_repo_scoped(tdh::CloudPublishCase {
             format: "go",
             key_prefix: "go",
@@ -5345,7 +5359,7 @@ mod catalog_registration_tests {
             fx.router_with_auth(super::router()),
             tdh::put(
                 format!("/{}/example.com/mod/@v/v1.2.3.zip", fx.repo_key),
-                super::test_module_zip("example.com/mod", "v1.2.3", "catalog"),
+                super::test_zip::test_module_zip("example.com/mod", "v1.2.3", "catalog"),
             ),
         )
         .await;
@@ -5404,7 +5418,9 @@ mod catalog_registration_tests {
             ("v1.1.0.zip", true),
         ] {
             let body = match file.strip_suffix(".zip") {
-                Some(version) => super::test_module_zip("example.com/repl", version, "repl"),
+                Some(version) => {
+                    super::test_zip::test_module_zip("example.com/repl", version, "repl")
+                }
                 None => bytes::Bytes::from_static(b"module example.com/repl\n"),
             };
             let mut req = tdh::put(format!("/{}/example.com/repl/@v/{file}", fx.repo_key), body);
@@ -5506,7 +5522,7 @@ mod republish_4812_tests {
             let uri = format!("/{}/example.com/again/@v/{leaf}", fx.repo_key);
             async move { tdh::send(app, tdh::put(uri, body)).await.0 }
         };
-        let zip = |text| super::test_module_zip("example.com/again", "v1.0.0", text);
+        let zip = |text| super::test_zip::test_module_zip("example.com/again", "v1.0.0", text);
         let mut got = Vec::new();
         for (leaf, stored, same, other) in [
             ("v1.0.0.zip", "v1.0.0.zip", zip("A"), zip("B")),
@@ -5568,7 +5584,7 @@ mod hosted_semver_7409_tests {
     /// Publish the `.mod` and the `.zip` of `module@version`.
     async fn publish(fx: &tdh::Fixture, module: &str, version: &str) {
         let go_mod = Bytes::from(format!("module {module}\n"));
-        let zip = super::test_module_zip(module, version, version);
+        let zip = super::test_zip::test_module_zip(module, version, version);
         for (leaf, body) in [
             (format!("{version}.mod"), go_mod),
             (format!("{version}.zip"), zip),
@@ -5697,7 +5713,7 @@ mod hosted_semver_7409_tests {
         for (version, ok) in [("v9.9.9", false), ("v1.0.0", true)] {
             let module = "example.com/demo";
             let body = if ok {
-                super::test_module_zip(module, version, "chunked")
+                super::test_zip::test_module_zip(module, version, "chunked")
             } else {
                 garbage.clone()
             };
@@ -5724,7 +5740,7 @@ mod hosted_semver_7409_tests {
         }
         for (version, ok) in [("v9.9.9", false), ("v1.0.0", true)] {
             let body = if ok {
-                super::test_module_zip("example.com", version, "rest")
+                super::test_zip::test_module_zip("example.com", version, "rest")
             } else {
                 garbage.clone()
             };
@@ -5917,7 +5933,7 @@ mod release_delete_5626_tests {
         for (leaf, body) in [
             (
                 "v1.2.3.zip",
-                super::test_module_zip("example.com/kept", "v1.2.3", "5626"),
+                super::test_zip::test_module_zip("example.com/kept", "v1.2.3", "5626"),
             ),
             (
                 "v1.2.3.mod",
