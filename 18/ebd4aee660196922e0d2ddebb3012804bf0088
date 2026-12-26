@@ -1,0 +1,45 @@
+changes/unreleased/7437-oci-upstream-failure-status.md
+  s_7295de5a5caaa6::t_9a96760d227aad 1-6
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_8565c81ad34d4c 2123-2124,2130-2145,2155,2175,2188
+  s_7295de5a5caaa6::t_052365e56e51db 2146-2154,2156-2174,2176-2187,2189-2191,21801-21857
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_7819e23b5ae97b 307-366,6205-6208,6233,6246-6247,6251-6253,6257-6265,6280,6357,6359-6365,6397-6398,6400,6586-6588,6591,16036-16042,16044-16052,59456-59818
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_94a6b0d91323b0 761,920-922,926-945,1488-1504,1516,1520,1527,3656-3667
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18ebd4aee660196922e0d2ddebb3012804bf0088",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 114,
+        "output_tokens": 13677,
+        "cache_creation_input_tokens": 1436706,
+        "cache_read_input_tokens": 13667948
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 114,
+          "output_tokens": 13677,
+          "cache_creation_input_tokens": 1436706,
+          "cache_read_input_tokens": 13667948
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
