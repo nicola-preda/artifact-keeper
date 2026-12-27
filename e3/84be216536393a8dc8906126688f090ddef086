@@ -2,6 +2,7 @@ changes/unreleased/7395-npm-version-document-age-gate.md
   s_7295de5a5caaa6::t_92a99f4a3606a4 1-8
 backend/src/api/handlers/npm.rs
   s_7295de5a5caaa6::t_6541e8014d48e1 4288-4294,4308-4317,4319-4328,4355,4357,4360-4392,4444-4469,4473-4485,4488,4491-4545,4771-4772,5300-5309,5316,5560-5563,5734-5783,5786-5787,5789,5792,5794-5809,5812-5825,5834-5842,5844-5850,5855-5856,6315-6318,6490-6491,6513-6515,6521,6523-6530,6588-6617,10160,10265,10272,17696-17701,17745,27880,28558-28908
+  s_7295de5a5caaa6::t_a67a569ee8bf09 5323-5332
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -35,49 +36,52 @@ backend/src/api/handlers/npm.rs
   "token_usage": {
     "attributable": {
       "total": {
-        "input_tokens": 6,
-        "output_tokens": 921,
-        "cache_creation_input_tokens": 1285,
-        "cache_read_input_tokens": 1388621
+        "input_tokens": 66,
+        "output_tokens": 20959,
+        "cache_creation_input_tokens": 252523,
+        "cache_read_input_tokens": 7412292
       },
       "by_tool_model": {
         "claude::claude-opus-5-5": {
-          "input_tokens": 6,
-          "output_tokens": 921,
-          "cache_creation_input_tokens": 1285,
-          "cache_read_input_tokens": 1388621
+          "input_tokens": 66,
+          "output_tokens": 20959,
+          "cache_creation_input_tokens": 252523,
+          "cache_read_input_tokens": 7412292
         }
       },
       "tool_uses": {
-        "bash": 1
+        "agent": 3,
+        "bash": 26,
+        "sendmessage": 2
       }
     },
     "carried": {
       "total": {
-        "input_tokens": 126,
-        "output_tokens": 37475,
-        "cache_creation_input_tokens": 550549,
-        "cache_read_input_tokens": 19332686
+        "input_tokens": 1080,
+        "output_tokens": 226247,
+        "cache_creation_input_tokens": 12116155,
+        "cache_read_input_tokens": 112879563
       },
       "by_tool_model": {
         "claude::claude-opus-5-5": {
-          "input_tokens": 126,
-          "output_tokens": 37475,
-          "cache_creation_input_tokens": 550549,
-          "cache_read_input_tokens": 19332686
+          "input_tokens": 1080,
+          "output_tokens": 226247,
+          "cache_creation_input_tokens": 12116155,
+          "cache_read_input_tokens": 112879563
         }
       }
     },
     "by_prompt": {
       "s_7295de5a5caaa6": {
-        "input_tokens": 6,
-        "output_tokens": 921,
-        "cache_creation_input_tokens": 1285,
-        "cache_read_input_tokens": 1388621
+        "input_tokens": 66,
+        "output_tokens": 20959,
+        "cache_creation_input_tokens": 252523,
+        "cache_read_input_tokens": 7412292
       }
     },
     "origins": [
-      "1fbef1a308519904d6c936411aad6500e9f9c847"
+      "1fbef1a308519904d6c936411aad6500e9f9c847",
+      "e384be216536393a8dc8906126688f090ddef086"
     ]
   },
   "activity": {
