@@ -26,6 +26,20 @@ changes/unreleased/7522-repository-delete-signing-key.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 456,
+    "ai_accepted": 456,
+    "git_diff_deleted_lines": 23,
+    "git_diff_added_lines": 456,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 456,
+        "ai_accepted": 456
+      }
+    }
+  },
   "token_usage": {
     "carried": {
       "total": {
