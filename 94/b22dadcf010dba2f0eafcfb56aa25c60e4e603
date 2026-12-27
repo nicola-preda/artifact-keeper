@@ -39,6 +39,20 @@ changes/unreleased/6975-rpm-repodata-content-hrefs.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 949,
+    "ai_accepted": 949,
+    "git_diff_deleted_lines": 42,
+    "git_diff_added_lines": 949,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 949,
+        "ai_accepted": 949
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -84,6 +98,11 @@ changes/unreleased/6975-rpm-repodata-content-hrefs.md
         "cache_read_input_tokens": 1300203
       }
     }
+  },
+  "activity": {
+    "added_sloc": 398,
+    "checkpoints": 2,
+    "span_seconds": 245
   },
   "proton_build": "1.7.6-proton.8"
 }
