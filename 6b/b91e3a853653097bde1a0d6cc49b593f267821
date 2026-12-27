@@ -1,0 +1,115 @@
+backend/migrations/515_promotion_history_oci_tags.sql
+  s_7295de5a5caaa6::t_fa5abad55e292f 1-21
+backend/src/api/handlers/trashed_release_identity_tests.rs
+  s_7295de5a5caaa6::t_d049999e770eaf 733
+backend/src/api/handlers/credential_scope_tests.rs
+  s_7295de5a5caaa6::t_234216e216f5ed 722,734
+.sqlx/query-5f6be0b876ec0b06a76c237a66e6f1bf60883e397cda4982f38fde3f9bc5af26.json
+  s_7295de5a5caaa6::t_c528caa893bbf2 3,14-15,21
+backend/src/api/handlers/repositories/delete_job.rs
+  s_7295de5a5caaa6::t_15c165d87c8dff 1867
+backend/src/api/handlers/promotion/target_tag_tests.rs
+  s_7295de5a5caaa6::t_f78b7f77400a50 451-456
+  s_7295de5a5caaa6::t_5e172005d7cbaa 1-450
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_9b748469a693e0 1713
+backend/src/api/handlers/promotion.rs
+  s_7295de5a5caaa6::t_3124435c0c6e8c 62-70
+  s_7295de5a5caaa6::t_b6b7fb2fa6ceee 909-976,2198,2222,2471,2502,2521,2531,2549
+  s_7295de5a5caaa6::t_c5f8735ad6ebb1 187-192
+  s_7295de5a5caaa6::t_3226383ce0c8c9 2112-2113,2128,2130,2138-2140,2160-2161,2192-2197,2217-2221,2235,2274,2287,2371,2404,2453-2470,2472-2474,2501,2503,2541,2579-2587,2593,2628-2629,2635,2660,2667,2676,2694-2699,2718,2740,3339,3580-3581,3605-3606,3682-3685,6588,6689,6771,6852,7032,7136,7245,7361,7767,7865,7940,7988,8052,8134,8156,8229,8270,8346,8386,8440,8553,8699,8818,8905,8987,9054,9163,9399,9527,9720,10286,12230-12233
+backend/src/api/handlers/approval.rs
+  s_7295de5a5caaa6::t_ab9ee40255ad3b 5086,5163
+backend/src/services/oci_promotion.rs
+  s_7295de5a5caaa6::t_2cb91ccb568da8 304-308
+  s_7295de5a5caaa6::t_204db63cdd5b68 317-318
+  s_7295de5a5caaa6::t_3b39d540b4d6c1 309-310
+changes/unreleased/7507-oci-promote-target-tag.md
+  s_7295de5a5caaa6::t_0f4db1566eb32d 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6bb91e3a853653097bde1a0d6cc49b593f267821",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 713,
+    "ai_accepted": 713,
+    "git_diff_deleted_lines": 31,
+    "git_diff_added_lines": 713,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 713,
+        "ai_accepted": 713
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 44,
+        "output_tokens": 18527,
+        "cache_creation_input_tokens": 403165,
+        "cache_read_input_tokens": 2923727
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 44,
+          "output_tokens": 18527,
+          "cache_creation_input_tokens": 403165,
+          "cache_read_input_tokens": 2923727
+        }
+      },
+      "tool_uses": {
+        "agent": 6,
+        "bash": 9,
+        "edit": 1,
+        "skill": 1,
+        "workflow": 1
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 1368,
+        "output_tokens": 404420,
+        "cache_creation_input_tokens": 2858467,
+        "cache_read_input_tokens": 117807284
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 1368,
+          "output_tokens": 404420,
+          "cache_creation_input_tokens": 2858467,
+          "cache_read_input_tokens": 117807284
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 44,
+        "output_tokens": 18527,
+        "cache_creation_input_tokens": 403165,
+        "cache_read_input_tokens": 2923727
+      }
+    }
+  },
+  "activity": {
+    "added_sloc": 628,
+    "deleted_sloc": 26,
+    "checkpoints": 9,
+    "span_seconds": 254
+  },
+  "proton_build": "1.7.6-proton.8"
+}
