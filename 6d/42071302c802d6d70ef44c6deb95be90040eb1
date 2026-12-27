@@ -26,6 +26,20 @@ docs/operations/graceful-shutdown.md
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 484,
+    "ai_accepted": 484,
+    "git_diff_deleted_lines": 10,
+    "git_diff_added_lines": 484,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 484,
+        "ai_accepted": 484
+      }
+    }
+  },
   "token_usage": {
     "attributable": {
       "total": {
@@ -71,6 +85,12 @@ docs/operations/graceful-shutdown.md
         "cache_read_input_tokens": 7665172
       }
     }
+  },
+  "activity": {
+    "added_sloc": 113,
+    "deleted_sloc": 3,
+    "checkpoints": 7,
+    "span_seconds": 134
   },
   "proton_build": "1.7.6-proton.8"
 }
