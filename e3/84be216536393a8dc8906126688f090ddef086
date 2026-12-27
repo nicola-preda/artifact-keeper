@@ -85,8 +85,9 @@ backend/src/api/handlers/npm.rs
     ]
   },
   "activity": {
-    "added_sloc": 9,
-    "checkpoints": 1
+    "added_sloc": 708,
+    "deleted_sloc": 238,
+    "checkpoints": 2
   },
   "proton_build": "1.7.6-proton.8"
 }
