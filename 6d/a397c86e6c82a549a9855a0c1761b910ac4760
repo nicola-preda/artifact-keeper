@@ -16,6 +16,20 @@ backend/src/api/handlers/npm.rs
       "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
     }
   },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 23,
+    "ai_accepted": 23,
+    "git_diff_deleted_lines": 26,
+    "git_diff_added_lines": 23,
+    "tool_model_breakdown": {
+      "claude::unknown": {
+        "ai_additions": 23,
+        "ai_accepted": 23
+      }
+    }
+  },
   "token_usage": {
     "carried": {
       "total": {
