@@ -1,0 +1,38 @@
+backend/src/api/handlers/npm.rs
+  s_7295de5a5caaa6::t_df53cc5bcc3579 27698-27701,27711-27715,27717,27720-27732
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6da397c86e6c82a549a9855a0c1761b910ac4760",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "unknown"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 22,
+        "output_tokens": 4965,
+        "cache_creation_input_tokens": 659480,
+        "cache_read_input_tokens": 2541103
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 22,
+          "output_tokens": 4965,
+          "cache_creation_input_tokens": 659480,
+          "cache_read_input_tokens": 2541103
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
