@@ -1,0 +1,48 @@
+backend/src/api/handlers/repositories.rs
+  s_7295de5a5caaa6::t_6cdc0460feb962 8328-8330,8345,8384-8388
+backend/src/api/handlers/repositories/delete_job.rs
+  s_7295de5a5caaa6::t_69d090a23a40c7 214-218,223,249,301-342,1381,1440,1483,1486,1528-1628,1647,1846,2033,2097,2181,2233,2285,2387,2461
+backend/src/api/handlers/signing.rs
+  s_7295de5a5caaa6::t_364873c33d844e 94-102,332-337,701,703,719,723-727,739,1522,1538-1544,1682,1715,1726-1737,3014-3202
+backend/src/services/signing_service.rs
+  s_7295de5a5caaa6::t_97b5391ad2c557 2238-2242,2251-2274,2295,2297
+changes/unreleased/7521-signing-config-unbind.md
+  s_7295de5a5caaa6::t_bdaf2ccea7ae76 1-9
+changes/unreleased/7522-repository-delete-signing-key.md
+  s_7295de5a5caaa6::t_c49e836c700653 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "784d98692fab926959f448b9e77372edb98a64f5",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 6,
+        "output_tokens": 556,
+        "cache_creation_input_tokens": 440583,
+        "cache_read_input_tokens": 477175
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 6,
+          "output_tokens": 556,
+          "cache_creation_input_tokens": 440583,
+          "cache_read_input_tokens": 477175
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
