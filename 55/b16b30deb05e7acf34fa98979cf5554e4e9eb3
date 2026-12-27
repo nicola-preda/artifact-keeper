@@ -1,0 +1,96 @@
+backend/src/api/handlers/upload.rs
+  s_7295de5a5caaa6::t_4010e268e6ee67 1582-1611
+backend/src/formats/pypi.rs
+  s_7295de5a5caaa6::t_e04f13cc3f65a0 454,513-516,533-535,537-544,546-579,581-619,621-623,989-996,2128-2130,2136-2137
+backend/src/api/handlers/pypi.rs
+  s_7295de5a5caaa6::t_bcb3511ad47faf 2048,2277,4038-4041,4422,4424-4440,6220,6222-6223,6238,6347,6350,6363,6398-6409,8520-8521,8554-8559,8684-8688,8729-8730,8739,8744-8753,8784-8805,8807-8811,8813-8815,8819,8945-8953,10526,10602-10622,10656,10978,11263,11411-11855,16141,16233,16285,16299,23515-23518,26038-26039,26044-26045,26110-26115,26147-26148,26208-26212
+backend/src/services/artifact_service.rs
+  s_7295de5a5caaa6::t_259c2cebd593d1 168-236,2261-2264
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_5e26b097675b5a 8513-8516,8529
+changes/unreleased/7406-pypi-upload-file-name.md
+  s_7295de5a5caaa6::t_6ad492f21335b2 1-10
+backend/src/api/handlers/mcp.rs
+  s_7295de5a5caaa6::t_d3e49d59a8b0b9 9996-10000,10006,10009-10010,10015,10024
+backend/src/api/handlers/mcp_shadow_fixtures.rs
+  s_7295de5a5caaa6::t_c100e27859b4e3 315-351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "55b16b30deb05e7acf34fa98979cf5554e4e9eb3",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 874,
+    "ai_accepted": 874,
+    "git_diff_deleted_lines": 150,
+    "git_diff_added_lines": 874,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 874,
+        "ai_accepted": 874
+      }
+    }
+  },
+  "token_usage": {
+    "attributable": {
+      "total": {
+        "input_tokens": 98,
+        "output_tokens": 19719,
+        "cache_creation_input_tokens": 238164,
+        "cache_read_input_tokens": 4941126
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 98,
+          "output_tokens": 19719,
+          "cache_creation_input_tokens": 238164,
+          "cache_read_input_tokens": 4941126
+        }
+      },
+      "tool_uses": {
+        "bash": 27,
+        "sendmessage": 2,
+        "taskstop": 1,
+        "toolsearch": 2
+      }
+    },
+    "carried": {
+      "total": {
+        "input_tokens": 746,
+        "output_tokens": 177898,
+        "cache_creation_input_tokens": 3294550,
+        "cache_read_input_tokens": 129320784
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 746,
+          "output_tokens": 177898,
+          "cache_creation_input_tokens": 3294550,
+          "cache_read_input_tokens": 129320784
+        }
+      }
+    },
+    "by_prompt": {
+      "s_7295de5a5caaa6": {
+        "input_tokens": 98,
+        "output_tokens": 19719,
+        "cache_creation_input_tokens": 238164,
+        "cache_read_input_tokens": 4941126
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
