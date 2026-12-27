@@ -1,0 +1,38 @@
+changes/unreleased/7320-virtual-member-digest-gate.md
+  s_7295de5a5caaa6::t_4f4d307a2b1b93 6,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4f31449ec3f323fcbf75c47289745bb4c2ae4a5b",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "unknown"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 32,
+        "output_tokens": 4156,
+        "cache_creation_input_tokens": 235397,
+        "cache_read_input_tokens": 2746056
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 32,
+          "output_tokens": 4156,
+          "cache_creation_input_tokens": 235397,
+          "cache_read_input_tokens": 2746056
+        }
+      }
+    }
+  },
+  "proton_build": "1.7.6-proton.8"
+}
