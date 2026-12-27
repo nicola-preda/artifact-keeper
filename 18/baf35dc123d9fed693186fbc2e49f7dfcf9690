@@ -1,0 +1,68 @@
+changes/unreleased/7437-oci-upstream-failure-status.md
+  s_7295de5a5caaa6::t_9a96760d227aad 1-6
+backend/src/services/proxy_service.rs
+  s_7295de5a5caaa6::t_8565c81ad34d4c 2123-2124,2130-2145,2155,2175,2188
+  s_7295de5a5caaa6::t_052365e56e51db 2146-2154,2156-2174,2176-2187,2189-2191,21909-21965
+backend/src/api/handlers/oci_v2.rs
+  s_7295de5a5caaa6::t_7819e23b5ae97b 307-366,6359-6362,6387,6400-6401,6405-6407,6411-6419,6434,6511,6513-6519,6551-6552,6554,6740-6742,6745,16583-16589,16591-16599,60695-61057
+backend/src/api/handlers/proxy_helpers.rs
+  s_7295de5a5caaa6::t_94a6b0d91323b0 761,920-922,926-945,1488-1504,1516,1520,1527,3656-3667
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "18baf35dc123d9fed693186fbc2e49f7dfcf9690",
+  "prompts": {},
+  "sessions": {
+    "s_7295de5a5caaa6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c56cd63b-ec7b-4cb0-bc81-e8eb3a40f352",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Nicola Preda <101360330+nicola-preda@users.noreply.github.com>"
+    }
+  },
+  "commit_stats": {
+    "human_additions": 0,
+    "unknown_additions": 0,
+    "ai_additions": 657,
+    "ai_accepted": 657,
+    "git_diff_deleted_lines": 62,
+    "git_diff_added_lines": 657,
+    "tool_model_breakdown": {
+      "claude::claude-opus-5-5": {
+        "ai_additions": 657,
+        "ai_accepted": 657
+      }
+    }
+  },
+  "token_usage": {
+    "carried": {
+      "total": {
+        "input_tokens": 114,
+        "output_tokens": 13677,
+        "cache_creation_input_tokens": 1436706,
+        "cache_read_input_tokens": 13667948
+      },
+      "by_tool_model": {
+        "claude::claude-opus-5-5": {
+          "input_tokens": 114,
+          "output_tokens": 13677,
+          "cache_creation_input_tokens": 1436706,
+          "cache_read_input_tokens": 13667948
+        }
+      }
+    },
+    "origins": [
+      "18ebd4aee660196922e0d2ddebb3012804bf0088"
+    ]
+  },
+  "activity": {
+    "added_sloc": 61,
+    "deleted_sloc": 2,
+    "checkpoints": 2,
+    "span_seconds": 241
+  },
+  "proton_build": "1.7.6-proton.8"
+}
